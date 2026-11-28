@@ -25,7 +25,7 @@ const poem = [
     'Together trekking trails through trees,',
     'Tallinn’s tiniest tower, tremendous treat.',
     'Taani treat? Tragically trapped!',
-    'Terrific trigger: tête-à-tête two!'
+    'Terrific trigger: tête-à-tête two?'
   ],
   [
     'Tuuli taken to town, table time,',
