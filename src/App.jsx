@@ -2,18 +2,6 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Gift, Snowflake } from 'lucide-react'
 
-/*
-  Skift dette tal for at se de forskellige færdige låger:
-
-  4  = Danish gingerbread houses
-  9  = Environmentally friendly present
-  10 = Tuuli trehvab Taani Tibu
-  17 = Sauna evening in Võsu
-  19 = Retro Danish gingerbread
-*/
-
-const previewDay = 19
-
 const poem = [
   [
     'Taani Tibu tries Tinder,',
@@ -124,6 +112,24 @@ const calendarDays = {
       'So apparently I’m now old enough for my childhood Christmas treats to be considered retro. 😂'
     ]
   }
+}
+
+/*
+  Secret links
+
+  KRM = Door 4
+  VXQ = Door 9
+  TPL = Door 10
+  NJF = Door 17
+  BWS = Door 19
+*/
+
+const secretLinks = {
+  KRM: 4,
+  VXQ: 9,
+  TPL: 10,
+  NJF: 17,
+  BWS: 19
 }
 
 function ChristmasDecorations() {
@@ -279,7 +285,11 @@ function StandardContent({ day }) {
   )
 }
 
-function OpenDoorContent({ dayNumber, day, onClose }) {
+function OpenDoorContent({
+  dayNumber,
+  day,
+  onClose
+}) {
   return (
     <motion.section
       key={`content-${dayNumber}`}
@@ -329,35 +339,61 @@ function OpenDoorContent({ dayNumber, day, onClose }) {
   )
 }
 
+function SecretCodeMessage() {
+  return (
+    <main className="calendar-page">
+      <section className="poem-card calendar-content-card">
+        <header className="poem-header">
+          <p className="door-label">
+            Teele’s Christmas Calendar
+          </p>
+
+          <h1>
+            Nothing to see here... 🎄
+          </h1>
+
+          <div className="title-line" />
+        </header>
+
+        <div className="day-message">
+          <p>
+            Nice try. 😄
+          </p>
+
+          <p>
+            You’ll have to wait for your next Christmas surprise.
+          </p>
+        </div>
+      </section>
+    </main>
+  )
+}
+
 export default function App() {
   const [open, setOpen] = useState(false)
 
-  const currentDay = calendarDays[previewDay]
+  const params =
+    new URLSearchParams(window.location.search)
+
+  const giftCode =
+    params
+      .get('gift')
+      ?.trim()
+      .toUpperCase()
+
+  const currentDayNumber =
+    secretLinks[giftCode]
+
+  const currentDay =
+    calendarDays[currentDayNumber]
+
+  /*
+    No valid secret code:
+    show the "Nice try" page.
+  */
 
   if (!currentDay) {
-    return (
-      <main className="calendar-page">
-        <section className="poem-card calendar-content-card">
-          <header className="poem-header">
-            <p className="door-label">
-              Calendar preview
-            </p>
-
-            <h1>
-              Door {previewDay} is not ready yet
-            </h1>
-
-            <div className="title-line" />
-          </header>
-
-          <div className="day-message">
-            <p>
-              Choose day 4, 9, 10, 17 or 19 in App.jsx.
-            </p>
-          </div>
-        </section>
-      </main>
-    )
+    return <SecretCodeMessage />
   }
 
   return (
@@ -369,12 +405,12 @@ export default function App() {
         <AnimatePresence mode="wait">
           {!open ? (
             <CalendarDoor
-              day={previewDay}
+              day={currentDayNumber}
               onOpen={() => setOpen(true)}
             />
           ) : (
             <OpenDoorContent
-              dayNumber={previewDay}
+              dayNumber={currentDayNumber}
               day={currentDay}
               onClose={() => setOpen(false)}
             />
