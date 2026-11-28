@@ -20,7 +20,7 @@ button {
 }
 
 /* =========================================================
-   PAGE AND BACKGROUND
+   PAGE
    ========================================================= */
 
 .calendar-page {
@@ -53,7 +53,6 @@ button {
     );
 }
 
-/* Small background snow */
 .calendar-page::before {
   content: "";
   position: fixed;
@@ -90,7 +89,6 @@ button {
     18px 91px;
 }
 
-/* Soft light behind the door */
 .calendar-page::after {
   content: "";
   position: fixed;
@@ -120,7 +118,7 @@ button {
 }
 
 /* =========================================================
-   LARGE SNOWFLAKES
+   SNOWFLAKES
    ========================================================= */
 
 .snowflake {
@@ -151,7 +149,7 @@ button {
 }
 
 /* =========================================================
-   CLOSED CHRISTMAS DOOR
+   CALENDAR DOOR
    ========================================================= */
 
 .calendar-door {
@@ -213,13 +211,6 @@ button {
 .calendar-door:hover {
   transform: translateY(-3px);
   filter: brightness(1.055);
-
-  box-shadow:
-    14px 22px 0 rgba(0, 0, 0, 0.23),
-    0 42px 95px rgba(0, 0, 0, 0.62),
-    0 0 0 8px #06120f,
-    0 0 0 10px rgba(235, 199, 100, 0.68),
-    inset 0 0 85px rgba(0, 0, 0, 0.2);
 }
 
 .calendar-door:focus-visible {
@@ -255,7 +246,7 @@ button {
 }
 
 /* =========================================================
-   TOP GARLAND
+   CHRISTMAS GARLAND
    ========================================================= */
 
 .christmas-garland {
@@ -335,7 +326,6 @@ button {
   height: 20px;
 
   transform: translateX(-50%);
-
   background: #dfc06b;
 }
 
@@ -406,16 +396,6 @@ button {
   border-radius: 4px;
 
   background:
-    radial-gradient(
-      circle at 50% 9px,
-      #fff1a1 0 1px,
-      transparent 2px
-    ),
-    radial-gradient(
-      circle at 50% calc(100% - 9px),
-      #fff1a1 0 1px,
-      transparent 2px
-    ),
     linear-gradient(
       90deg,
       #88631e 0%,
@@ -506,13 +486,7 @@ button {
 
   border-radius: 50%;
 
-  background:
-    radial-gradient(
-      circle at 50% 40%,
-      rgba(255, 255, 255, 0.05),
-      transparent 70%
-    ),
-    #0b342a;
+  background: #0b342a;
 
   box-shadow:
     0 0 0 7px rgba(5, 42, 29, 0.34);
@@ -549,9 +523,6 @@ button {
       #c63243 18%,
       #881a29 75%
     );
-
-  box-shadow:
-    1px 3px 4px rgba(0, 0, 0, 0.34);
 }
 
 .berry-one {
@@ -609,9 +580,6 @@ button {
       #dd4351,
       #9f1d2c 66%
     );
-
-  box-shadow:
-    0 5px 8px rgba(0, 0, 0, 0.35);
 }
 
 .bow-left,
@@ -628,9 +596,6 @@ button {
       #a61f30 66%,
       #781422 100%
     );
-
-  box-shadow:
-    0 5px 8px rgba(0, 0, 0, 0.3);
 }
 
 .bow-left {
@@ -658,13 +623,14 @@ button {
       #8e1726
     );
 
-  clip-path: polygon(
-    0 0,
-    100% 0,
-    88% 100%,
-    50% 78%,
-    12% 100%
-  );
+  clip-path:
+    polygon(
+      0 0,
+      100% 0,
+      88% 100%,
+      50% 78%,
+      12% 100%
+    );
 }
 
 .bow-tail-left {
@@ -678,7 +644,7 @@ button {
 }
 
 /* =========================================================
-   CALENDAR NAME INSIDE WREATH
+   CALENDAR NAME
    ========================================================= */
 
 .calendar-name {
@@ -703,8 +669,7 @@ button {
   text-transform: uppercase;
 
   text-shadow:
-    0 2px 3px rgba(0, 0, 0, 0.85),
-    0 0 9px rgba(255, 224, 149, 0.18);
+    0 2px 3px rgba(0, 0, 0, 0.85);
 }
 
 .calendar-name span {
@@ -740,12 +705,11 @@ button {
 
   box-shadow:
     inset 0 0 0 8px rgba(0, 0, 0, 0.13),
-    inset 0 0 0 9px rgba(226, 188, 89, 0.2),
-    0 8px 18px rgba(0, 0, 0, 0.18);
+    inset 0 0 0 9px rgba(226, 188, 89, 0.2);
 }
 
 /* =========================================================
-   DECEMBER HEADING
+   DECEMBER
    ========================================================= */
 
 .december-heading {
@@ -764,9 +728,6 @@ button {
   font-weight: 700;
   letter-spacing: 3.5px;
   text-transform: uppercase;
-
-  text-shadow:
-    0 2px 4px rgba(0, 0, 0, 0.75);
 }
 
 .heading-line {
@@ -791,7 +752,7 @@ button {
 }
 
 /* =========================================================
-   NUMBER
+   DOOR NUMBER
    ========================================================= */
 
 .door-number {
@@ -809,12 +770,11 @@ button {
 
   text-shadow:
     3px 5px 0 #71531c,
-    7px 10px 14px rgba(0, 0, 0, 0.48),
-    0 0 28px rgba(255, 216, 115, 0.16);
+    7px 10px 14px rgba(0, 0, 0, 0.48);
 }
 
 /* =========================================================
-   STARS AROUND NUMBER
+   STARS
    ========================================================= */
 
 .door-stars {
@@ -826,12 +786,8 @@ button {
 
 .star {
   position: absolute;
-
   color: #fff2ca;
   font-size: 17px;
-
-  text-shadow:
-    0 2px 5px rgba(0, 0, 0, 0.55);
 }
 
 .star-one {
@@ -857,7 +813,7 @@ button {
 }
 
 /* =========================================================
-   GIFT AND TAP TEXT
+   GIFT
    ========================================================= */
 
 .gift-icon {
@@ -867,13 +823,10 @@ button {
   width: 39px;
   height: 39px;
 
-  margin-top: 0;
-
   color: #d9b451;
 
   filter:
-    drop-shadow(0 3px 2px rgba(0, 0, 0, 0.48))
-    drop-shadow(0 0 8px rgba(228, 189, 87, 0.2));
+    drop-shadow(0 3px 2px rgba(0, 0, 0, 0.48));
 }
 
 .tap-text {
@@ -887,16 +840,12 @@ button {
   font-family: Arial, Helvetica, sans-serif;
   font-size: 11px;
   font-weight: 700;
-  font-style: normal;
   letter-spacing: 3px;
   text-transform: uppercase;
-
-  text-shadow:
-    0 2px 5px rgba(0, 0, 0, 0.7);
 }
 
 /* =========================================================
-   BRASS DOOR KNOB
+   DOOR KNOB
    ========================================================= */
 
 .door-knob {
@@ -921,8 +870,7 @@ button {
     );
 
   box-shadow:
-    4px 5px 7px rgba(0, 0, 0, 0.52),
-    0 0 0 3px rgba(85, 55, 10, 0.33);
+    4px 5px 7px rgba(0, 0, 0, 0.52);
 }
 
 .knob-highlight {
@@ -935,11 +883,12 @@ button {
 
   border-radius: 50%;
 
-  background: rgba(255, 249, 194, 0.87);
+  background:
+    rgba(255, 249, 194, 0.87);
 }
 
 /* =========================================================
-   HOLLY DECORATIONS
+   HOLLY
    ========================================================= */
 
 .holly {
@@ -978,10 +927,6 @@ button {
       #3e8b63,
       #155038
     );
-
-  box-shadow:
-    inset 0 -3px 5px rgba(0, 0, 0, 0.26),
-    0 4px 6px rgba(0, 0, 0, 0.24);
 }
 
 .leaf-one {
@@ -1014,15 +959,10 @@ button {
       #bd293c 20%,
       #7e1725 78%
     );
-
-  box-shadow:
-    -9px 5px 0 -2px #a71f32,
-    8px 7px 0 -2px #c62b3e,
-    1px 4px 5px rgba(0, 0, 0, 0.38);
 }
 
 /* =========================================================
-   OPEN DOOR: POEM CARD
+   OPEN DOOR / CONTENT CARD
    ========================================================= */
 
 .poem-card {
@@ -1034,7 +974,10 @@ button {
 
   color: #26372f;
 
-  border: 1px solid rgba(255, 255, 255, 0.76);
+  border:
+    1px solid
+    rgba(255, 255, 255, 0.76);
+
   border-radius: 30px;
 
   background:
@@ -1054,7 +997,6 @@ button {
     0 0 0 3px rgba(215, 177, 83, 0.22);
 }
 
-/* Subtle paper decoration */
 .poem-card::before {
   content: "";
   position: absolute;
@@ -1062,12 +1004,16 @@ button {
   z-index: 0;
   pointer-events: none;
 
-  border: 1px solid rgba(181, 150, 88, 0.28);
+  border:
+    1px solid
+    rgba(181, 150, 88, 0.28);
+
   border-radius: 20px;
 }
 
 .poem-header,
 .poem,
+.day-content,
 .close-button {
   position: relative;
   z-index: 1;
@@ -1075,7 +1021,7 @@ button {
 
 .poem-header {
   width: 100%;
-  margin-bottom: 38px;
+  margin-bottom: 32px;
   text-align: center;
 }
 
@@ -1098,13 +1044,17 @@ button {
 
   color: #7d1f25;
 
-  font-family: Georgia, "Times New Roman", serif;
-  font-size: clamp(29px, 6vw, 41px);
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size:
+    clamp(29px, 6vw, 41px);
+
   font-weight: 400;
   line-height: 1.16;
   text-align: center;
-
-  overflow-wrap: anywhere;
 }
 
 .title-line {
@@ -1115,15 +1065,99 @@ button {
   background: #b59658;
 }
 
+/* =========================================================
+   DAY IMAGE
+   IMPORTANT: fixed image area prevents the huge card
+   ========================================================= */
+
+.day-content {
+  width: 100%;
+  text-align: center;
+}
+
+.day-image-frame {
+  width: 100%;
+  max-width: 440px;
+  height: 330px;
+
+  margin: 0 auto 28px;
+  padding: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  overflow: hidden;
+
+  border-radius: 16px;
+
+  background: #eee4cf;
+
+  border:
+    1px solid
+    rgba(181, 150, 88, 0.35);
+
+  box-shadow:
+    0 10px 28px
+    rgba(0, 0, 0, 0.18);
+}
+
+.day-image {
+  display: block;
+
+  width: 100%;
+  height: 100%;
+
+  object-fit: contain;
+
+  border-radius: 10px;
+}
+
+/* =========================================================
+   NORMAL DAY TEXT
+   ========================================================= */
+
+.day-message {
+  width: 100%;
+  max-width: 470px;
+  margin: 0 auto;
+
+  color: #27372f;
+
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
+  font-size: 18px;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.day-message p {
+  margin: 0 0 18px;
+}
+
+.day-message p:last-child {
+  margin-bottom: 0;
+}
+
+/* =========================================================
+   POEM
+   ========================================================= */
+
 .poem {
   width: 100%;
   margin: 0 auto;
 
   color: #27372f;
 
-  font-family: Georgia, "Times New Roman", serif;
+  font-family:
+    Georgia,
+    "Times New Roman",
+    serif;
+
   font-size: 18px;
-  font-weight: 400;
   line-height: 1.55;
   text-align: center;
 }
@@ -1138,34 +1172,39 @@ button {
 
 .verse p {
   margin: 2px 0;
-  padding: 0;
-
   text-align: center;
-  overflow-wrap: anywhere;
 }
+
+/* =========================================================
+   CLOSE BUTTON
+   ========================================================= */
 
 .close-button {
   display: block;
 
-  margin: 43px auto 0;
+  margin: 42px auto 0;
   padding: 10px 14px;
 
   cursor: pointer;
 
   color: #8c292e;
+
   border: 0;
-  border-bottom: 1px solid transparent;
+  border-bottom:
+    1px solid
+    transparent;
+
   background: transparent;
 
-  font-family: Arial, Helvetica, sans-serif;
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
   font-size: 11px;
   font-weight: 700;
   letter-spacing: 2px;
   text-transform: uppercase;
-
-  transition:
-    color 0.2s ease,
-    border-color 0.2s ease;
 }
 
 .close-button:hover {
@@ -1173,49 +1212,19 @@ button {
   border-bottom-color: #b59658;
 }
 
-.close-button:focus-visible {
-  outline: 2px solid #8c292e;
-  outline-offset: 4px;
-}
-
-/* =========================================================
-   TABLET
-   ========================================================= */
-
-@media (max-width: 700px) {
-  .calendar-page {
-    padding: 35px 20px;
-  }
-
-  .calendar-container {
-    max-width: 520px;
-  }
-
-  .calendar-door {
-    min-height: 720px;
-  }
-
-  .upper-door-panel,
-  .lower-door-panel {
-    left: 51px;
-    right: 51px;
-  }
-
-  .poem-card {
-    padding:
-      44px
-      36px;
-  }
-}
-
 /* =========================================================
    PHONE
    ========================================================= */
 
 @media (max-width: 600px) {
+
   .calendar-page {
     align-items: flex-start;
-    padding: 25px 14px 35px;
+
+    padding:
+      25px
+      14px
+      35px;
   }
 
   .calendar-container {
@@ -1227,24 +1236,6 @@ button {
 
     border-width: 3px;
     border-radius: 17px;
-
-    box-shadow:
-      7px 12px 0 rgba(0, 0, 0, 0.22),
-      0 27px 60px rgba(0, 0, 0, 0.58),
-      0 0 0 6px #06120f,
-      0 0 0 8px rgba(226, 188, 89, 0.53),
-      inset 0 0 65px rgba(0, 0, 0, 0.22);
-  }
-
-  .calendar-door:hover {
-    transform: none;
-
-    box-shadow:
-      7px 12px 0 rgba(0, 0, 0, 0.22),
-      0 27px 60px rgba(0, 0, 0, 0.58),
-      0 0 0 6px #06120f,
-      0 0 0 8px rgba(226, 188, 89, 0.53),
-      inset 0 0 65px rgba(0, 0, 0, 0.22);
   }
 
   .door-border {
@@ -1296,7 +1287,6 @@ button {
 
   .door-number {
     margin-top: 9px;
-
     font-size: 137px;
   }
 
@@ -1332,27 +1322,9 @@ button {
 
   .door-knob {
     right: 24px;
+
     width: 21px;
     height: 21px;
-  }
-
-  .holly {
-    transform: scale(0.82) rotate(-17deg);
-  }
-
-  .holly-left {
-    left: -5px;
-    top: 365px;
-  }
-
-  .holly-right {
-    right: -5px;
-    top: 360px;
-
-    transform:
-      scaleX(-1)
-      scale(0.82)
-      rotate(-17deg);
   }
 
   .snowflake-one {
@@ -1369,10 +1341,15 @@ button {
     bottom: 16px;
   }
 
+  /*
+     Open content card
+  */
+
   .poem-card {
     padding:
-      37px
-      20px;
+      34px
+      20px
+      38px;
 
     border-radius: 22px;
   }
@@ -1383,14 +1360,52 @@ button {
   }
 
   .poem-header {
-    margin-bottom: 31px;
+    margin-bottom: 26px;
   }
 
   .poem-header h1 {
     padding: 0 3px;
 
-    font-size: clamp(27px, 8.5vw, 36px);
+    font-size:
+      clamp(27px, 8.5vw, 36px);
+
     line-height: 1.14;
+  }
+
+  /*
+     Image:
+     fixed height is the important change.
+  */
+
+  .day-image-frame {
+    width: 100%;
+    max-width: 100%;
+    height: 280px;
+
+    margin: 0 auto 24px;
+    padding: 8px;
+
+    border-radius: 12px;
+  }
+
+  .day-image {
+    width: 100%;
+    height: 100%;
+
+    object-fit: contain;
+
+    border-radius: 8px;
+  }
+
+  .day-message {
+    max-width: 100%;
+
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .day-message p {
+    margin-bottom: 16px;
   }
 
   .poem {
@@ -1407,7 +1422,7 @@ button {
   }
 
   .close-button {
-    margin-top: 37px;
+    margin-top: 34px;
   }
 }
 
@@ -1416,6 +1431,7 @@ button {
    ========================================================= */
 
 @media (max-width: 380px) {
+
   .calendar-page {
     padding-left: 10px;
     padding-right: 10px;
@@ -1450,32 +1466,22 @@ button {
     font-size: 126px;
   }
 
-  .star-one {
-    left: 24px;
-  }
-
-  .star-two {
-    right: 24px;
-  }
-
-  .star-three {
-    left: 37px;
-  }
-
-  .star-four {
-    right: 37px;
-  }
-
   .poem-card {
     padding:
-      34px
-      16px;
+      32px
+      15px
+      36px;
   }
 
   .poem-header h1 {
     font-size: 27px;
   }
 
+  .day-image-frame {
+    height: 245px;
+  }
+
+  .day-message,
   .poem {
     font-size: 15.5px;
   }
@@ -1486,6 +1492,7 @@ button {
    ========================================================= */
 
 @media (prefers-reduced-motion: reduce) {
+
   *,
   *::before,
   *::after {
