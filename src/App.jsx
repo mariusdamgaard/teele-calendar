@@ -75,7 +75,7 @@ const calendarDays = {
   4: {
     type: 'image',
     title: 'Danish gingerbread',
-    image: '/images/day-04-danish-gingerbread.jpg',
+    image: './images/day-04-danish-gingerbread.jpg',
     imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
       'You’ve tried Estonian gingerbread and Finnish gingerbread.',
