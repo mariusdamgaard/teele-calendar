@@ -76,32 +76,110 @@ export default function App() {
               className="calendar-door"
               initial={{ opacity: 0, scale: 0.96 }}
               animate={{ opacity: 1, scale: 1 }}
-              exit={{ rotateY: -85, opacity: 0 }}
+              exit={{
+                rotateY: -85,
+                opacity: 0,
+                transformOrigin: 'left center'
+              }}
               transition={{ duration: 0.65 }}
               onClick={() => setOpen(true)}
             >
+              {/* Gold outer and inner door frames */}
               <div className="door-border" />
 
-              <p className="calendar-name">
-                Teele’s Christmas Calendar
-              </p>
+              {/* Christmas garland at top */}
+              <div className="christmas-garland" aria-hidden="true">
+                <div className="garland-branch garland-left" />
+                <div className="garland-branch garland-middle" />
+                <div className="garland-branch garland-right" />
 
-              <div className="door-number">
-                {doorNumber}
+                <span className="ornament ornament-red-one" />
+                <span className="ornament ornament-gold-one" />
+                <span className="ornament ornament-red-two" />
+                <span className="ornament ornament-gold-two" />
               </div>
 
-              <Gift className="gift-icon" />
+              {/* Door hinges */}
+              <div className="door-hinges" aria-hidden="true">
+                <span className="hinge hinge-one" />
+                <span className="hinge hinge-two" />
+                <span className="hinge hinge-three" />
+              </div>
 
-              <p className="tap-text">
-                Tap to open
-              </p>
+              {/* Upper decorative door panel with wreath */}
+              <div className="upper-door-panel">
+                <div className="christmas-wreath" aria-hidden="true">
+                  <span className="wreath-berry berry-one" />
+                  <span className="wreath-berry berry-two" />
+                  <span className="wreath-berry berry-three" />
+                  <span className="wreath-berry berry-four" />
+
+                  <div className="wreath-bow">
+                    <span className="bow-left" />
+                    <span className="bow-centre" />
+                    <span className="bow-right" />
+                    <span className="bow-tail bow-tail-left" />
+                    <span className="bow-tail bow-tail-right" />
+                  </div>
+                </div>
+
+                <p className="calendar-name">
+                  <span>Teele’s</span>
+                  <span>Christmas</span>
+                  <span>Calendar</span>
+                </p>
+              </div>
+
+              {/* Lower door panel */}
+              <div className="lower-door-panel">
+                <div className="december-heading">
+                  <span className="heading-line" />
+                  <span>December</span>
+                  <span className="heading-line" />
+                </div>
+
+                <div className="door-number">
+                  {doorNumber}
+                </div>
+
+                <div className="door-stars" aria-hidden="true">
+                  <span className="star star-one">✦</span>
+                  <span className="star star-two">✦</span>
+                  <span className="star star-three">✦</span>
+                  <span className="star star-four">✦</span>
+                </div>
+
+                <Gift className="gift-icon" />
+
+                <p className="tap-text">
+                  Tap to open
+                </p>
+              </div>
+
+              {/* Brass door knob */}
+              <div className="door-knob" aria-hidden="true">
+                <span className="knob-highlight" />
+              </div>
+
+              {/* Small holly decorations */}
+              <div className="holly holly-left" aria-hidden="true">
+                <span className="holly-leaf leaf-one" />
+                <span className="holly-leaf leaf-two" />
+                <span className="holly-berry" />
+              </div>
+
+              <div className="holly holly-right" aria-hidden="true">
+                <span className="holly-leaf leaf-one" />
+                <span className="holly-leaf leaf-two" />
+                <span className="holly-berry" />
+              </div>
             </motion.button>
           ) : (
             <motion.section
               key="poem"
               className="poem-card"
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
+              initial={{ opacity: 0, y: 20, scale: 0.98 }}
+              animate={{ opacity: 1, y: 0, scale: 1 }}
               transition={{ duration: 0.6 }}
             >
               <header className="poem-header">
