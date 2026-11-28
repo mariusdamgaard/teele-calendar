@@ -75,7 +75,7 @@ const calendarDays = {
   4: {
     type: 'image',
     title: 'Danish gingerbread',
-    image: './images/day-04-danish-gingerbread.jpg',
+    image: `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
       'You’ve tried Estonian gingerbread and Finnish gingerbread.',
@@ -104,7 +104,7 @@ const calendarDays = {
   17: {
     type: 'image',
     title: 'A sauna evening in Võsu?',
-    image: '/images/day-17-northern-lights.jpg',
+    image: `${import.meta.env.BASE_URL}images/day-17-northern-lights.jpg`,
     imageAlt: 'Northern Lights over the water near Võsu',
     paragraphs: [
       'If I was lucky enough to match with you, maybe I’m lucky enough to make this happen again too. 😄',
@@ -116,7 +116,7 @@ const calendarDays = {
   19: {
     type: 'image',
     title: 'Retro Danish gingerbread',
-    image: '/images/day-19-retro-gingerbread.jpg',
+    image: `${import.meta.env.BASE_URL}images/day-19-retro-gingerbread.jpg`,
     imageAlt: 'Danish gingerbread from childhood',
     paragraphs: [
       'A little more Danish gingerbread. 🇩🇰🎄',
