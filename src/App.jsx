@@ -60,6 +60,42 @@ const poem = [
 ]
 
 const calendarDays = {
+  1: {
+    type: 'image',
+    title: 'Happy 1st of December, Teele 🎄',
+    image: `${import.meta.env.BASE_URL}images/day-01-christmas-rose.jpg`,
+    imageAlt: 'A Christmas rose',
+    paragraphs: [
+      'Just a little something to start December with.',
+      'A Christmas rose and a warm thought from me to you. ❤️',
+      'I hope December brings you lots of little reasons to smile.'
+    ]
+  },
+
+  2: {
+    type: 'image',
+    title: 'A little something for 2027... ❤️',
+    image: `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
+    imageAlt: 'Reute Restoran in Võsu',
+    paragraphs: [
+      'I’m hoping that sometime next year I might manage to tempt you to Võsu.',
+      'And if I do, perhaps I can also tempt you into joining me for a romantic dinner at Reute. 😊',
+      'No date, no deadline. Just an invitation waiting for the right evening.'
+    ],
+    link: {
+      text: 'Curious about the place? Have a look at Reute Restoran ↗',
+      url: 'https://reute.ee/reute-restoran/'
+    }
+  },
+
+  3: {
+    type: 'bowling',
+    title: 'How about a game of bowling? 🎳',
+    paragraphs: [
+      'You choose the time and the place, and I’ll join you. 😊'
+    ]
+  },
+
   4: {
     type: 'image',
     title: 'Danish gingerbread',
@@ -71,6 +107,10 @@ const calendarDays = {
       'So today’s little Christmas challenge is three Danish gingerbread houses.',
       'We can build them, taste them and decide which country wins. ❤️'
     ]
+  },
+
+  5: {
+    type: 'hundred'
   },
 
   9: {
@@ -114,18 +154,12 @@ const calendarDays = {
   }
 }
 
-/*
-  Secret links
-
-  KRM = Door 4
-  VXQ = Door 9
-  TPL = Door 10
-  NJF = Door 17
-  BWS = Door 19
-*/
-
 const secretLinks = {
+  RQS: 1,
+  MFD: 2,
+  ZKP: 3,
   KRM: 4,
+  XHT: 5,
   VXQ: 9,
   TPL: 10,
   NJF: 17,
@@ -221,9 +255,7 @@ function CalendarDoor({ day, onOpen }) {
           <span className="heading-line" />
         </div>
 
-        <div className="door-number">
-          {day}
-        </div>
+        <div className="door-number">{day}</div>
 
         <div className="door-stars" aria-hidden="true">
           <span className="star star-one">✦</span>
@@ -246,10 +278,7 @@ function PoemContent() {
   return (
     <div className="poem">
       {poem.map((verse, verseIndex) => (
-        <div
-          className="verse"
-          key={verseIndex}
-        >
+        <div className="verse" key={verseIndex}>
           {verse.map((line, lineIndex) => (
             <p key={lineIndex}>
               {line}
@@ -258,6 +287,384 @@ function PoemContent() {
         </div>
       ))}
     </div>
+  )
+}
+
+function BowlingPin({ left, delay, rotate, x }) {
+  return (
+    <motion.div
+      initial={{
+        rotate: 0,
+        x: 0,
+        y: 0
+      }}
+      animate={{
+        rotate: [0, 0, rotate],
+        x: [0, 0, x],
+        y: [0, 0, 18]
+      }}
+      transition={{
+        duration: 2.4,
+        delay,
+        times: [0, 0.62, 1],
+        ease: 'easeInOut',
+        repeat: Infinity,
+        repeatDelay: 1.4
+      }}
+      style={{
+        position: 'absolute',
+        left,
+        bottom: '31px',
+        width: '22px',
+        height: '66px',
+        transformOrigin: 'center bottom'
+      }}
+    >
+      <div
+        style={{
+          position: 'absolute',
+          left: '6px',
+          top: 0,
+          width: '10px',
+          height: '15px',
+          borderRadius: '50% 50% 35% 35%',
+          background: '#fffaf0',
+          border: '1px solid rgba(123, 92, 48, 0.25)'
+        }}
+      />
+
+      <div
+        style={{
+          position: 'absolute',
+          left: '3px',
+          top: '11px',
+          width: '16px',
+          height: '51px',
+          borderRadius: '35% 35% 48% 48%',
+          background:
+            'linear-gradient(90deg, #eee5d4, #ffffff 48%, #e8dfcf)',
+          border: '1px solid rgba(123, 92, 48, 0.25)'
+        }}
+      />
+
+      <div
+        style={{
+          position: 'absolute',
+          left: '3px',
+          top: '21px',
+          width: '16px',
+          height: '5px',
+          background: '#b52838'
+        }}
+      />
+
+      <div
+        style={{
+          position: 'absolute',
+          left: '3px',
+          top: '29px',
+          width: '16px',
+          height: '4px',
+          background: '#b52838'
+        }}
+      />
+    </motion.div>
+  )
+}
+
+function BowlingAnimation() {
+  return (
+    <div
+      style={{
+        width: '100%',
+        maxWidth: '470px',
+        height: '260px',
+        margin: '0 auto 30px',
+        position: 'relative',
+        overflow: 'hidden',
+        borderRadius: '18px',
+        background:
+          'linear-gradient(180deg, #173b36 0%, #173b36 35%, #c99a55 36%, #e0b875 100%)',
+        border: '1px solid rgba(181, 150, 88, 0.42)',
+        boxShadow: '0 12px 30px rgba(0, 0, 0, 0.18)'
+      }}
+    >
+      <div
+        style={{
+          position: 'absolute',
+          left: 0,
+          right: 0,
+          bottom: '23px',
+          height: '8px',
+          background: 'rgba(107, 65, 24, 0.28)'
+        }}
+      />
+
+      <BowlingPin
+        left="68%"
+        delay={0}
+        rotate={-70}
+        x={-25}
+      />
+
+      <BowlingPin
+        left="74%"
+        delay={0.04}
+        rotate={66}
+        x={27}
+      />
+
+      <BowlingPin
+        left="80%"
+        delay={0.08}
+        rotate={82}
+        x={35}
+      />
+
+      <BowlingPin
+        left="71%"
+        delay={0.02}
+        rotate={-82}
+        x={-38}
+      />
+
+      <BowlingPin
+        left="77%"
+        delay={0.06}
+        rotate={74}
+        x={42}
+      />
+
+      <motion.div
+        initial={{
+          x: -90,
+          rotate: 0
+        }}
+        animate={{
+          x: [-90, 370, 370],
+          rotate: [0, 720, 720]
+        }}
+        transition={{
+          duration: 2.4,
+          times: [0, 0.64, 1],
+          ease: 'easeIn',
+          repeat: Infinity,
+          repeatDelay: 1.4
+        }}
+        style={{
+          position: 'absolute',
+          left: '6%',
+          bottom: '29px',
+          zIndex: 4,
+          width: '58px',
+          height: '58px',
+          borderRadius: '50%',
+          background:
+            'radial-gradient(circle at 34% 28%, #586983 0 7%, #25344d 13%, #111827 70%)',
+          boxShadow: '4px 8px 12px rgba(0, 0, 0, 0.38)'
+        }}
+      />
+
+      <motion.div
+        animate={{
+          opacity: [0, 0, 1, 0],
+          scale: [0.5, 0.5, 1.2, 1.5]
+        }}
+        transition={{
+          duration: 2.4,
+          times: [0, 0.6, 0.72, 1],
+          repeat: Infinity,
+          repeatDelay: 1.4
+        }}
+        style={{
+          position: 'absolute',
+          right: '16%',
+          bottom: '87px',
+          zIndex: 8,
+          fontSize: '40px'
+        }}
+        aria-hidden="true"
+      >
+        💥
+      </motion.div>
+    </div>
+  )
+}
+
+function HundredAnimation({ onClose }) {
+  const pieces = Array.from({ length: 24 })
+
+  return (
+    <motion.button
+      type="button"
+      onClick={onClose}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.5 }}
+      style={{
+        appearance: 'none',
+        width: '100%',
+        minHeight: '620px',
+        position: 'relative',
+        overflow: 'hidden',
+        cursor: 'pointer',
+        border: '3px solid rgba(226, 188, 89, 0.72)',
+        borderRadius: '30px',
+        background:
+          'radial-gradient(circle at center, #fff8df 0%, #f5e7c2 48%, #dbc081 100%)',
+        boxShadow:
+          '0 28px 75px rgba(0, 0, 0, 0.48), 0 0 0 5px rgba(215, 177, 83, 0.18)'
+      }}
+      aria-label="100"
+    >
+      {pieces.map((_, index) => {
+        const angle = (Math.PI * 2 * index) / pieces.length
+        const distance = 100 + (index % 5) * 17
+
+        return (
+          <motion.span
+            key={index}
+            initial={{
+              opacity: 0,
+              scale: 0,
+              x: 0,
+              y: 0
+            }}
+            animate={{
+              opacity: [0, 1, 0],
+              scale: [0, 1, 0.5],
+              x: Math.cos(angle) * distance,
+              y: Math.sin(angle) * distance
+            }}
+            transition={{
+              delay: 1.45 + index * 0.02,
+              duration: 1.5,
+              repeat: Infinity,
+              repeatDelay: 2.1
+            }}
+            style={{
+              position: 'absolute',
+              left: '50%',
+              top: '50%',
+              width: index % 3 === 0 ? '11px' : '7px',
+              height: index % 3 === 0 ? '11px' : '7px',
+              borderRadius: index % 2 === 0 ? '50%' : '2px',
+              background:
+                index % 3 === 0
+                  ? '#a82032'
+                  : index % 3 === 1
+                    ? '#d9ad47'
+                    : '#27654f'
+            }}
+          />
+        )
+      })}
+
+      <div
+        style={{
+          position: 'absolute',
+          inset: 0,
+          display: 'flex',
+          alignItems: 'center',
+          justifyContent: 'center'
+        }}
+      >
+        <motion.span
+          initial={{
+            x: -250,
+            opacity: 0
+          }}
+          animate={{
+            x: 0,
+            opacity: 1
+          }}
+          transition={{
+            duration: 0.8,
+            ease: 'backOut'
+          }}
+          style={{
+            color: '#8f2030',
+            fontFamily: 'Georgia, "Times New Roman", serif',
+            fontSize: 'clamp(100px, 28vw, 210px)',
+            fontWeight: 700,
+            lineHeight: 1,
+            textShadow:
+              '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
+          }}
+        >
+          1
+        </motion.span>
+
+        <motion.span
+          initial={{
+            y: -250,
+            opacity: 0,
+            scale: 0.3
+          }}
+          animate={{
+            y: 0,
+            opacity: 1,
+            scale: [0.3, 1.15, 1]
+          }}
+          transition={{
+            delay: 0.38,
+            duration: 0.85,
+            ease: 'backOut'
+          }}
+          style={{
+            color: '#27654f',
+            fontFamily: 'Georgia, "Times New Roman", serif',
+            fontSize: 'clamp(100px, 28vw, 210px)',
+            fontWeight: 700,
+            lineHeight: 1,
+            textShadow:
+              '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
+          }}
+        >
+          0
+        </motion.span>
+
+        <motion.span
+          initial={{
+            x: 250,
+            opacity: 0
+          }}
+          animate={{
+            x: 0,
+            opacity: 1,
+            scale: [1, 1.08, 1]
+          }}
+          transition={{
+            x: {
+              delay: 0.72,
+              duration: 0.8,
+              ease: 'backOut'
+            },
+            opacity: {
+              delay: 0.72,
+              duration: 0.4
+            },
+            scale: {
+              delay: 1.55,
+              duration: 1,
+              repeat: Infinity,
+              repeatDelay: 2.2
+            }
+          }}
+          style={{
+            color: '#8f2030',
+            fontFamily: 'Georgia, "Times New Roman", serif',
+            fontSize: 'clamp(100px, 28vw, 210px)',
+            fontWeight: 700,
+            lineHeight: 1,
+            textShadow:
+              '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
+          }}
+        >
+          0
+        </motion.span>
+      </div>
+    </motion.button>
   )
 }
 
@@ -274,12 +681,39 @@ function StandardContent({ day }) {
         </figure>
       )}
 
+      {day.type === 'bowling' && (
+        <BowlingAnimation />
+      )}
+
       <div className="day-message">
-        {day.paragraphs.map((paragraph, index) => (
+        {day.paragraphs?.map((paragraph, index) => (
           <p key={index}>
             {paragraph}
           </p>
         ))}
+
+        {day.link && (
+          <p>
+            <a
+              href={day.link.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              style={{
+                display: 'inline-block',
+                marginTop: '5px',
+                color: '#8c292e',
+                fontFamily: 'Arial, Helvetica, sans-serif',
+                fontSize: '14px',
+                fontWeight: 700,
+                textDecoration: 'none',
+                borderBottom: '1px solid #b59658',
+                paddingBottom: '3px'
+              }}
+            >
+              {day.link.text}
+            </a>
+          </p>
+        )}
       </div>
     </div>
   )
@@ -290,6 +724,12 @@ function OpenDoorContent({
   day,
   onClose
 }) {
+  if (day.type === 'hundred') {
+    return (
+      <HundredAnimation onClose={onClose} />
+    )
+  }
+
   return (
     <motion.section
       key={`content-${dayNumber}`}
@@ -356,10 +796,7 @@ function SecretCodeMessage() {
         </header>
 
         <div className="day-message">
-          <p>
-            Nice try. 😄
-          </p>
-
+          <p>Nice try. 😄</p>
           <p>
             You’ll have to wait for your next Christmas surprise.
           </p>
@@ -386,11 +823,6 @@ export default function App() {
 
   const currentDay =
     calendarDays[currentDayNumber]
-
-  /*
-    No valid secret code:
-    show the "Nice try" page.
-  */
 
   if (!currentDay) {
     return <SecretCodeMessage />
