@@ -320,4 +320,1178 @@ button {
   display: block;
   border-radius: 50%;
 
-  box
+  box-shadow:
+    inset 3px 3px 5px rgba(255, 255, 255, 0.25),
+    inset -3px -4px 5px rgba(0, 0, 0, 0.23),
+    0 5px 7px rgba(0, 0, 0, 0.36);
+}
+
+.ornament::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -19px;
+  width: 1px;
+  height: 20px;
+
+  transform: translateX(-50%);
+
+  background: #dfc06b;
+}
+
+.ornament::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: -4px;
+  width: 9px;
+  height: 5px;
+
+  transform: translateX(-50%);
+
+  border-radius: 2px 2px 0 0;
+  background: #d3aa44;
+}
+
+.ornament-red-one {
+  left: 12%;
+  top: 41px;
+  width: 21px;
+  height: 21px;
+  background: #aa2335;
+}
+
+.ornament-gold-one {
+  left: 34%;
+  top: 54px;
+  width: 17px;
+  height: 17px;
+  background: #dfb94c;
+}
+
+.ornament-red-two {
+  right: 31%;
+  top: 48px;
+  width: 23px;
+  height: 23px;
+  background: #c42f42;
+}
+
+.ornament-gold-two {
+  right: 11%;
+  top: 37px;
+  width: 18px;
+  height: 18px;
+  background: #e3c15c;
+}
+
+/* =========================================================
+   DOOR HINGES
+   ========================================================= */
+
+.door-hinges {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+}
+
+.hinge {
+  position: absolute;
+  left: 31px;
+  width: 13px;
+  height: 45px;
+
+  border: 1px solid #6f501b;
+  border-radius: 4px;
+
+  background:
+    radial-gradient(
+      circle at 50% 9px,
+      #fff1a1 0 1px,
+      transparent 2px
+    ),
+    radial-gradient(
+      circle at 50% calc(100% - 9px),
+      #fff1a1 0 1px,
+      transparent 2px
+    ),
+    linear-gradient(
+      90deg,
+      #88631e 0%,
+      #e1bd59 45%,
+      #9c7428 100%
+    );
+
+  box-shadow:
+    2px 3px 5px rgba(0, 0, 0, 0.38);
+}
+
+.hinge-one {
+  top: 165px;
+}
+
+.hinge-two {
+  top: 360px;
+}
+
+.hinge-three {
+  top: 565px;
+}
+
+/* =========================================================
+   UPPER DOOR PANEL
+   ========================================================= */
+
+.upper-door-panel {
+  position: absolute;
+  top: 92px;
+  left: 58px;
+  right: 58px;
+  height: 260px;
+  z-index: 3;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 2px solid rgba(226, 188, 89, 0.92);
+  border-radius: 10px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.035),
+      transparent 61%
+    ),
+    rgba(3, 35, 29, 0.37);
+
+  box-shadow:
+    inset 0 0 0 8px rgba(0, 0, 0, 0.13),
+    inset 0 0 0 9px rgba(226, 188, 89, 0.2),
+    0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================================
+   CHRISTMAS WREATH
+   ========================================================= */
+
+.christmas-wreath {
+  width: 184px;
+  height: 184px;
+  position: relative;
+  z-index: 2;
+
+  border-radius: 50%;
+
+  background:
+    repeating-conic-gradient(
+      from 5deg,
+      #2f795a 0deg 8deg,
+      #174d37 8deg 16deg,
+      #3b8a66 16deg 23deg,
+      #113e2c 23deg 31deg
+    );
+
+  box-shadow:
+    inset 0 0 0 16px rgba(7, 42, 30, 0.4),
+    inset 0 0 18px rgba(0, 0, 0, 0.4),
+    0 8px 17px rgba(0, 0, 0, 0.35);
+}
+
+.christmas-wreath::before {
+  content: "";
+  position: absolute;
+  inset: 39px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(255, 255, 255, 0.05),
+      transparent 70%
+    ),
+    #0b342a;
+
+  box-shadow:
+    0 0 0 7px rgba(5, 42, 29, 0.34);
+}
+
+.christmas-wreath::after {
+  content: "";
+  position: absolute;
+  inset: -5px;
+
+  border-radius: 50%;
+
+  background:
+    repeating-conic-gradient(
+      from 11deg,
+      transparent 0deg 9deg,
+      rgba(107, 171, 126, 0.4) 9deg 12deg,
+      transparent 12deg 20deg
+    );
+}
+
+.wreath-berry {
+  position: absolute;
+  z-index: 4;
+  width: 11px;
+  height: 11px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 35% 30%,
+      #f8757d 0 10%,
+      #c63243 18%,
+      #881a29 75%
+    );
+
+  box-shadow:
+    1px 3px 4px rgba(0, 0, 0, 0.34);
+}
+
+.berry-one {
+  top: 30px;
+  left: 32px;
+}
+
+.berry-two {
+  top: 27px;
+  right: 37px;
+}
+
+.berry-three {
+  bottom: 50px;
+  left: 21px;
+}
+
+.berry-four {
+  bottom: 57px;
+  right: 19px;
+}
+
+/* =========================================================
+   WREATH BOW
+   ========================================================= */
+
+.wreath-bow {
+  position: absolute;
+  left: 50%;
+  bottom: -22px;
+  z-index: 8;
+
+  width: 115px;
+  height: 82px;
+
+  transform: translateX(-50%);
+}
+
+.bow-centre {
+  position: absolute;
+  left: 50%;
+  top: 4px;
+  z-index: 4;
+
+  width: 28px;
+  height: 26px;
+
+  transform: translateX(-50%) rotate(45deg);
+
+  border-radius: 5px;
+
+  background:
+    linear-gradient(
+      145deg,
+      #dd4351,
+      #9f1d2c 66%
+    );
+
+  box-shadow:
+    0 5px 8px rgba(0, 0, 0, 0.35);
+}
+
+.bow-left,
+.bow-right {
+  position: absolute;
+  top: 0;
+  width: 50px;
+  height: 35px;
+
+  background:
+    radial-gradient(
+      ellipse at center,
+      #d43b4a 0%,
+      #a61f30 66%,
+      #781422 100%
+    );
+
+  box-shadow:
+    0 5px 8px rgba(0, 0, 0, 0.3);
+}
+
+.bow-left {
+  left: 4px;
+  transform: rotate(-15deg);
+  border-radius: 60% 15% 50% 20%;
+}
+
+.bow-right {
+  right: 4px;
+  transform: rotate(15deg);
+  border-radius: 15% 60% 20% 50%;
+}
+
+.bow-tail {
+  position: absolute;
+  top: 25px;
+  width: 25px;
+  height: 55px;
+
+  background:
+    linear-gradient(
+      180deg,
+      #bd2b3c,
+      #8e1726
+    );
+
+  clip-path: polygon(
+    0 0,
+    100% 0,
+    88% 100%,
+    50% 78%,
+    12% 100%
+  );
+}
+
+.bow-tail-left {
+  left: 33px;
+  transform: rotate(10deg);
+}
+
+.bow-tail-right {
+  right: 33px;
+  transform: rotate(-10deg);
+}
+
+/* =========================================================
+   CALENDAR NAME INSIDE WREATH
+   ========================================================= */
+
+.calendar-name {
+  position: absolute;
+  z-index: 7;
+
+  width: 110px;
+  margin: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  color: #fff3cf;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 1.45;
+  letter-spacing: 1.4px;
+  text-align: center;
+  text-transform: uppercase;
+
+  text-shadow:
+    0 2px 3px rgba(0, 0, 0, 0.85),
+    0 0 9px rgba(255, 224, 149, 0.18);
+}
+
+.calendar-name span {
+  display: block;
+}
+
+/* =========================================================
+   LOWER DOOR PANEL
+   ========================================================= */
+
+.lower-door-panel {
+  position: absolute;
+  left: 58px;
+  right: 58px;
+  bottom: 56px;
+  height: 335px;
+  z-index: 3;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+
+  border: 2px solid rgba(226, 188, 89, 0.92);
+  border-radius: 10px;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.035),
+      transparent 61%
+    ),
+    rgba(3, 35, 29, 0.37);
+
+  box-shadow:
+    inset 0 0 0 8px rgba(0, 0, 0, 0.13),
+    inset 0 0 0 9px rgba(226, 188, 89, 0.2),
+    0 8px 18px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================================================
+   DECEMBER HEADING
+   ========================================================= */
+
+.december-heading {
+  width: 78%;
+  margin-top: 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+
+  color: #fff0c4;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 3.5px;
+  text-transform: uppercase;
+
+  text-shadow:
+    0 2px 4px rgba(0, 0, 0, 0.75);
+}
+
+.heading-line {
+  flex: 1;
+  height: 1px;
+
+  background:
+    linear-gradient(
+      90deg,
+      transparent,
+      #ddba5c
+    );
+}
+
+.heading-line:last-child {
+  background:
+    linear-gradient(
+      90deg,
+      #ddba5c,
+      transparent
+    );
+}
+
+/* =========================================================
+   NUMBER
+   ========================================================= */
+
+.door-number {
+  position: relative;
+  z-index: 5;
+
+  margin-top: 6px;
+
+  color: #e4bd57;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 154px;
+  font-weight: 700;
+  line-height: 0.92;
+
+  text-shadow:
+    3px 5px 0 #71531c,
+    7px 10px 14px rgba(0, 0, 0, 0.48),
+    0 0 28px rgba(255, 216, 115, 0.16);
+}
+
+/* =========================================================
+   STARS AROUND NUMBER
+   ========================================================= */
+
+.door-stars {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.star {
+  position: absolute;
+
+  color: #fff2ca;
+  font-size: 17px;
+
+  text-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.55);
+}
+
+.star-one {
+  left: 38px;
+  top: 120px;
+}
+
+.star-two {
+  right: 39px;
+  top: 130px;
+}
+
+.star-three {
+  left: 54px;
+  top: 225px;
+  font-size: 12px;
+}
+
+.star-four {
+  right: 53px;
+  top: 219px;
+  font-size: 13px;
+}
+
+/* =========================================================
+   GIFT AND TAP TEXT
+   ========================================================= */
+
+.gift-icon {
+  position: relative;
+  z-index: 5;
+
+  width: 39px;
+  height: 39px;
+
+  margin-top: 0;
+
+  color: #d9b451;
+
+  filter:
+    drop-shadow(0 3px 2px rgba(0, 0, 0, 0.48))
+    drop-shadow(0 0 8px rgba(228, 189, 87, 0.2));
+}
+
+.tap-text {
+  position: relative;
+  z-index: 5;
+
+  margin: 16px 0 0;
+
+  color: #fff1ca;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  font-style: normal;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+
+  text-shadow:
+    0 2px 5px rgba(0, 0, 0, 0.7);
+}
+
+/* =========================================================
+   BRASS DOOR KNOB
+   ========================================================= */
+
+.door-knob {
+  position: absolute;
+  right: 35px;
+  top: 57%;
+  z-index: 9;
+
+  width: 25px;
+  height: 25px;
+
+  border: 2px solid #745014;
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 35% 30%,
+      #fff1a1 0 8%,
+      #e8c45d 16%,
+      #b5872c 57%,
+      #6f501b 100%
+    );
+
+  box-shadow:
+    4px 5px 7px rgba(0, 0, 0, 0.52),
+    0 0 0 3px rgba(85, 55, 10, 0.33);
+}
+
+.knob-highlight {
+  position: absolute;
+  left: 5px;
+  top: 4px;
+
+  width: 5px;
+  height: 5px;
+
+  border-radius: 50%;
+
+  background: rgba(255, 249, 194, 0.87);
+}
+
+/* =========================================================
+   HOLLY DECORATIONS
+   ========================================================= */
+
+.holly {
+  position: absolute;
+  z-index: 8;
+
+  width: 86px;
+  height: 67px;
+
+  pointer-events: none;
+}
+
+.holly-left {
+  left: 5px;
+  top: 400px;
+  transform: rotate(-17deg);
+}
+
+.holly-right {
+  right: 5px;
+  top: 393px;
+  transform: scaleX(-1) rotate(-17deg);
+}
+
+.holly-leaf {
+  position: absolute;
+  width: 56px;
+  height: 25px;
+
+  border-radius:
+    60% 15% 60% 15%;
+
+  background:
+    linear-gradient(
+      145deg,
+      #3e8b63,
+      #155038
+    );
+
+  box-shadow:
+    inset 0 -3px 5px rgba(0, 0, 0, 0.26),
+    0 4px 6px rgba(0, 0, 0, 0.24);
+}
+
+.leaf-one {
+  left: 0;
+  top: 15px;
+  transform: rotate(-22deg);
+}
+
+.leaf-two {
+  left: 29px;
+  top: 25px;
+  transform: rotate(23deg);
+}
+
+.holly-berry {
+  position: absolute;
+  left: 34px;
+  top: 23px;
+  z-index: 3;
+
+  width: 17px;
+  height: 17px;
+
+  border-radius: 50%;
+
+  background:
+    radial-gradient(
+      circle at 35% 30%,
+      #ef6c75 0 10%,
+      #bd293c 20%,
+      #7e1725 78%
+    );
+
+  box-shadow:
+    -9px 5px 0 -2px #a71f32,
+    8px 7px 0 -2px #c62b3e,
+    1px 4px 5px rgba(0, 0, 0, 0.38);
+}
+
+/* =========================================================
+   OPEN DOOR: POEM CARD
+   ========================================================= */
+
+.poem-card {
+  width: 100%;
+  position: relative;
+  overflow: hidden;
+
+  padding: 48px 54px;
+
+  color: #26372f;
+
+  border: 1px solid rgba(255, 255, 255, 0.76);
+  border-radius: 30px;
+
+  background:
+    radial-gradient(
+      circle at 50% 0%,
+      rgba(255, 255, 255, 0.95),
+      transparent 38%
+    ),
+    linear-gradient(
+      180deg,
+      #fffaf0 0%,
+      #f7f0df 100%
+    );
+
+  box-shadow:
+    0 28px 75px rgba(0, 0, 0, 0.48),
+    0 0 0 3px rgba(215, 177, 83, 0.22);
+}
+
+/* Subtle paper decoration */
+.poem-card::before {
+  content: "";
+  position: absolute;
+  inset: 16px;
+  z-index: 0;
+  pointer-events: none;
+
+  border: 1px solid rgba(181, 150, 88, 0.28);
+  border-radius: 20px;
+}
+
+.poem-header,
+.poem,
+.close-button {
+  position: relative;
+  z-index: 1;
+}
+
+.poem-header {
+  width: 100%;
+  margin-bottom: 38px;
+  text-align: center;
+}
+
+.door-label {
+  margin: 0;
+
+  color: #8c292e;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-align: center;
+  text-transform: uppercase;
+}
+
+.poem-header h1 {
+  max-width: 100%;
+  margin: 15px auto 0;
+
+  color: #7d1f25;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(29px, 6vw, 41px);
+  font-weight: 400;
+  line-height: 1.16;
+  text-align: center;
+
+  overflow-wrap: anywhere;
+}
+
+.title-line {
+  width: 67px;
+  height: 1px;
+  margin: 23px auto 0;
+
+  background: #b59658;
+}
+
+.poem {
+  width: 100%;
+  margin: 0 auto;
+
+  color: #27372f;
+
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: center;
+}
+
+.verse {
+  margin: 0 0 29px;
+}
+
+.verse:last-child {
+  margin-bottom: 0;
+}
+
+.verse p {
+  margin: 2px 0;
+  padding: 0;
+
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.close-button {
+  display: block;
+
+  margin: 43px auto 0;
+  padding: 10px 14px;
+
+  cursor: pointer;
+
+  color: #8c292e;
+  border: 0;
+  border-bottom: 1px solid transparent;
+  background: transparent;
+
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+
+  transition:
+    color 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.close-button:hover {
+  color: #4f1115;
+  border-bottom-color: #b59658;
+}
+
+.close-button:focus-visible {
+  outline: 2px solid #8c292e;
+  outline-offset: 4px;
+}
+
+/* =========================================================
+   TABLET
+   ========================================================= */
+
+@media (max-width: 700px) {
+  .calendar-page {
+    padding: 35px 20px;
+  }
+
+  .calendar-container {
+    max-width: 520px;
+  }
+
+  .calendar-door {
+    min-height: 720px;
+  }
+
+  .upper-door-panel,
+  .lower-door-panel {
+    left: 51px;
+    right: 51px;
+  }
+
+  .poem-card {
+    padding:
+      44px
+      36px;
+  }
+}
+
+/* =========================================================
+   PHONE
+   ========================================================= */
+
+@media (max-width: 600px) {
+  .calendar-page {
+    align-items: flex-start;
+    padding: 25px 14px 35px;
+  }
+
+  .calendar-container {
+    max-width: 430px;
+  }
+
+  .calendar-door {
+    min-height: 690px;
+
+    border-width: 3px;
+    border-radius: 17px;
+
+    box-shadow:
+      7px 12px 0 rgba(0, 0, 0, 0.22),
+      0 27px 60px rgba(0, 0, 0, 0.58),
+      0 0 0 6px #06120f,
+      0 0 0 8px rgba(226, 188, 89, 0.53),
+      inset 0 0 65px rgba(0, 0, 0, 0.22);
+  }
+
+  .calendar-door:hover {
+    transform: none;
+
+    box-shadow:
+      7px 12px 0 rgba(0, 0, 0, 0.22),
+      0 27px 60px rgba(0, 0, 0, 0.58),
+      0 0 0 6px #06120f,
+      0 0 0 8px rgba(226, 188, 89, 0.53),
+      inset 0 0 65px rgba(0, 0, 0, 0.22);
+  }
+
+  .door-border {
+    inset: 17px;
+  }
+
+  .christmas-garland {
+    left: 16px;
+    right: 16px;
+  }
+
+  .upper-door-panel {
+    top: 85px;
+    left: 40px;
+    right: 40px;
+    height: 235px;
+  }
+
+  .christmas-wreath {
+    width: 165px;
+    height: 165px;
+  }
+
+  .christmas-wreath::before {
+    inset: 35px;
+  }
+
+  .calendar-name {
+    width: 102px;
+
+    font-size: 10px;
+    letter-spacing: 1px;
+  }
+
+  .lower-door-panel {
+    left: 40px;
+    right: 40px;
+    bottom: 43px;
+    height: 315px;
+  }
+
+  .december-heading {
+    width: 72%;
+    margin-top: 35px;
+
+    font-size: 10px;
+    letter-spacing: 2.8px;
+  }
+
+  .door-number {
+    margin-top: 9px;
+
+    font-size: 137px;
+  }
+
+  .gift-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .tap-text {
+    margin-top: 14px;
+
+    font-size: 10px;
+    letter-spacing: 2.4px;
+  }
+
+  .hinge {
+    left: 22px;
+    width: 11px;
+    height: 40px;
+  }
+
+  .hinge-one {
+    top: 145px;
+  }
+
+  .hinge-two {
+    top: 330px;
+  }
+
+  .hinge-three {
+    top: 525px;
+  }
+
+  .door-knob {
+    right: 24px;
+    width: 21px;
+    height: 21px;
+  }
+
+  .holly {
+    transform: scale(0.82) rotate(-17deg);
+  }
+
+  .holly-left {
+    left: -5px;
+    top: 365px;
+  }
+
+  .holly-right {
+    right: -5px;
+    top: 360px;
+
+    transform:
+      scaleX(-1)
+      scale(0.82)
+      rotate(-17deg);
+  }
+
+  .snowflake-one {
+    width: 42px;
+    height: 42px;
+    top: 18px;
+    left: 10px;
+  }
+
+  .snowflake-two {
+    width: 58px;
+    height: 58px;
+    right: 10px;
+    bottom: 16px;
+  }
+
+  .poem-card {
+    padding:
+      37px
+      20px;
+
+    border-radius: 22px;
+  }
+
+  .poem-card::before {
+    inset: 10px;
+    border-radius: 15px;
+  }
+
+  .poem-header {
+    margin-bottom: 31px;
+  }
+
+  .poem-header h1 {
+    padding: 0 3px;
+
+    font-size: clamp(27px, 8.5vw, 36px);
+    line-height: 1.14;
+  }
+
+  .poem {
+    font-size: 16px;
+    line-height: 1.5;
+  }
+
+  .verse {
+    margin-bottom: 25px;
+  }
+
+  .verse p {
+    margin: 3px 0;
+  }
+
+  .close-button {
+    margin-top: 37px;
+  }
+}
+
+/* =========================================================
+   VERY SMALL PHONES
+   ========================================================= */
+
+@media (max-width: 380px) {
+  .calendar-page {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .calendar-door {
+    min-height: 660px;
+  }
+
+  .upper-door-panel {
+    left: 33px;
+    right: 33px;
+    height: 225px;
+  }
+
+  .lower-door-panel {
+    left: 33px;
+    right: 33px;
+    height: 304px;
+  }
+
+  .christmas-wreath {
+    width: 153px;
+    height: 153px;
+  }
+
+  .christmas-wreath::before {
+    inset: 33px;
+  }
+
+  .door-number {
+    font-size: 126px;
+  }
+
+  .star-one {
+    left: 24px;
+  }
+
+  .star-two {
+    right: 24px;
+  }
+
+  .star-three {
+    left: 37px;
+  }
+
+  .star-four {
+    right: 37px;
+  }
+
+  .poem-card {
+    padding:
+      34px
+      16px;
+  }
+
+  .poem-header h1 {
+    font-size: 27px;
+  }
+
+  .poem {
+    font-size: 15.5px;
+  }
+}
+
+/* =========================================================
+   REDUCED MOTION
+   ========================================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+  }
+}
