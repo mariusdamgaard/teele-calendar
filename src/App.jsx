@@ -12,7 +12,7 @@ import { Gift, Snowflake } from 'lucide-react'
   19 = Retro Danish gingerbread
 */
 
-const previewDay = 4
+const previewDay = 17
 
 const poem = [
   [
