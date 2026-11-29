@@ -63,8 +63,7 @@ const calendarDays = {
   1: {
     type: 'image',
     title: 'Happy 1st of December, Teele 🎄',
-    image:
-      `${import.meta.env.BASE_URL}images/day-01-christmas-rose.jpg`,
+    image: `${import.meta.env.BASE_URL}images/day-01-christmas-rose.jpg`,
     imageAlt: 'A Christmas rose',
     paragraphs: [
       'Just a little something to start December with.',
@@ -76,8 +75,7 @@ const calendarDays = {
   2: {
     type: 'image',
     title: 'A little something for 2027... ❤️',
-    image:
-      `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
+    image: `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
     imageAlt: 'Reute Restoran in Võsu',
     paragraphs: [
       'I’m hoping that sometime next year I might manage to tempt you to Võsu.',
@@ -101,8 +99,7 @@ const calendarDays = {
   4: {
     type: 'image',
     title: 'Danish gingerbread',
-    image:
-      `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
+    image: `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
       'You’ve tried Estonian gingerbread and Finnish gingerbread.',
@@ -119,10 +116,8 @@ const calendarDays = {
   6: {
     type: 'image',
     title: 'Sig det med hjerter ❤️',
-    image:
-      `${import.meta.env.BASE_URL}images/day-06-danish-christmas-heart.jpg`,
-    imageAlt:
-      'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
+    image: `${import.meta.env.BASE_URL}images/day-06-danish-christmas-heart.jpg`,
+    imageAlt: 'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
     paragraphs: [
       'There isn’t really a good English expression for this, so you’ll get it in Danish:',
       '“Sig det med hjerter.” ❤️',
@@ -136,10 +131,8 @@ const calendarDays = {
   7: {
     type: 'image',
     title: 'A walk to Käsmu for an ice cream? 🍦',
-    image:
-      `${import.meta.env.BASE_URL}images/day-07-kasmu-collage.jpg`,
-    imageAlt:
-      'Käsmu shop and the harbour in Käsmu',
+    image: `${import.meta.env.BASE_URL}images/day-07-kasmu-collage.jpg`,
+    imageAlt: 'Käsmu shop and harbour',
     paragraphs: [
       'From Võsu to Käsmu and back again.',
       'Walking... or maybe running. 😄',
@@ -170,10 +163,8 @@ const calendarDays = {
   10: {
     type: 'image',
     title: 'I was going to give you a Christmas tree... 🎄',
-    image:
-      `${import.meta.env.BASE_URL}images/day-10-chocolate-christmas-tree.jpg`,
-    imageAlt:
-      'A Christmas-tree-shaped box of Celebrations chocolates',
+    image: `${import.meta.env.BASE_URL}images/day-10-chocolate-christmas-tree.jpg`,
+    imageAlt: 'Christmas-tree-shaped box of Celebrations chocolates',
     paragraphs: [
       'Then I remembered they are rather difficult to wrap.',
       'So I went for the chocolate version instead. 😄',
@@ -189,10 +180,8 @@ const calendarDays = {
   13: {
     type: 'image',
     title: 'Time for another little taste of Danish Christmas. 🇩🇰🎄',
-    image:
-      `${import.meta.env.BASE_URL}images/day-13-danish-christmas-cookies.jpg`,
-    imageAlt:
-      'A green tin of Danish Christmas cookies',
+    image: `${import.meta.env.BASE_URL}images/day-13-danish-christmas-cookies.jpg`,
+    imageAlt: 'Danish Christmas cookies',
     paragraphs: [
       'In Denmark we eat a lot of these cookies at Christmas, and ideally I should have baked them myself.',
       'Unfortunately, my Danish heritage apparently didn’t include the necessary baking skills. 😄',
@@ -215,10 +204,8 @@ const calendarDays = {
   17: {
     type: 'image',
     title: 'A sauna evening in Võsu?',
-    image:
-      `${import.meta.env.BASE_URL}images/day-17-northern-lights.jpg`,
-    imageAlt:
-      'Northern Lights over the water near Võsu',
+    image: `${import.meta.env.BASE_URL}images/day-17-northern-lights.jpg`,
+    imageAlt: 'Northern Lights over the water near Võsu',
     paragraphs: [
       'If I was lucky enough to match with you, maybe I’m lucky enough to make this happen again too. 😄',
       'Sauna, a cold trip outside, and if the sky decides to cooperate, maybe even a Northern Lights show.',
@@ -229,10 +216,8 @@ const calendarDays = {
   19: {
     type: 'image',
     title: 'Retro Danish gingerbread',
-    image:
-      `${import.meta.env.BASE_URL}images/day-19-retro-gingerbread.jpg`,
-    imageAlt:
-      'Danish gingerbread from childhood',
+    image: `${import.meta.env.BASE_URL}images/day-19-retro-gingerbread.jpg`,
+    imageAlt: 'Danish gingerbread from childhood',
     paragraphs: [
       'A little more Danish gingerbread. 🇩🇰🎄',
       'This is what gingerbread looked like when I was a kid.',
@@ -240,26 +225,6 @@ const calendarDays = {
     ]
   }
 }
-
-/*
-  Secret links:
-
-  RQS = Day 1
-  MFD = Day 2
-  ZKP = Day 3
-  KRM = Day 4
-  XHT = Day 5
-  GLV = Day 6
-  PNC = Day 7
-  YBF = Day 8
-  VXQ = Day 9
-  CBR = Day 10
-  TPL = Day 11
-  DKC = Day 13
-  MCD = Day 16
-  NJF = Day 17
-  BWS = Day 19
-*/
 
 const secretLinks = {
   RQS: 1,
@@ -284,10 +249,7 @@ function ChristmasDecorations() {
     <>
       <div className="door-border" />
 
-      <div
-        className="christmas-garland"
-        aria-hidden="true"
-      >
+      <div className="christmas-garland" aria-hidden="true">
         <div className="garland-branch garland-left" />
         <div className="garland-branch garland-middle" />
         <div className="garland-branch garland-right" />
@@ -298,20 +260,14 @@ function ChristmasDecorations() {
         <span className="ornament ornament-gold-two" />
       </div>
 
-      <div
-        className="door-hinges"
-        aria-hidden="true"
-      >
+      <div className="door-hinges" aria-hidden="true">
         <span className="hinge hinge-one" />
         <span className="hinge hinge-two" />
         <span className="hinge hinge-three" />
       </div>
 
       <div className="upper-door-panel">
-        <div
-          className="christmas-wreath"
-          aria-hidden="true"
-        >
+        <div className="christmas-wreath" aria-hidden="true">
           <span className="wreath-berry berry-one" />
           <span className="wreath-berry berry-two" />
           <span className="wreath-berry berry-three" />
@@ -333,26 +289,17 @@ function ChristmasDecorations() {
         </p>
       </div>
 
-      <div
-        className="door-knob"
-        aria-hidden="true"
-      >
+      <div className="door-knob" aria-hidden="true">
         <span className="knob-highlight" />
       </div>
 
-      <div
-        className="holly holly-left"
-        aria-hidden="true"
-      >
+      <div className="holly holly-left" aria-hidden="true">
         <span className="holly-leaf leaf-one" />
         <span className="holly-leaf leaf-two" />
         <span className="holly-berry" />
       </div>
 
-      <div
-        className="holly holly-right"
-        aria-hidden="true"
-      >
+      <div className="holly holly-right" aria-hidden="true">
         <span className="holly-leaf leaf-one" />
         <span className="holly-leaf leaf-two" />
         <span className="holly-berry" />
@@ -366,22 +313,14 @@ function CalendarDoor({ day, onOpen }) {
     <motion.button
       key={`door-${day}`}
       className="calendar-door"
-      initial={{
-        opacity: 0,
-        scale: 0.96
-      }}
-      animate={{
-        opacity: 1,
-        scale: 1
-      }}
+      initial={{ opacity: 0, scale: 0.96 }}
+      animate={{ opacity: 1, scale: 1 }}
       exit={{
         rotateY: -85,
         opacity: 0,
         transformOrigin: 'left center'
       }}
-      transition={{
-        duration: 0.65
-      }}
+      transition={{ duration: 0.65 }}
       onClick={onOpen}
       aria-label={`Open door ${day}`}
     >
@@ -398,10 +337,7 @@ function CalendarDoor({ day, onOpen }) {
           {day}
         </div>
 
-        <div
-          className="door-stars"
-          aria-hidden="true"
-        >
+        <div className="door-stars" aria-hidden="true">
           <span className="star star-one">✦</span>
           <span className="star star-two">✦</span>
           <span className="star star-three">✦</span>
@@ -481,8 +417,7 @@ function BowlingPin({
           height: '15px',
           borderRadius: '50% 50% 35% 35%',
           background: '#fffaf0',
-          border:
-            '1px solid rgba(123, 92, 48, 0.25)'
+          border: '1px solid rgba(123, 92, 48, 0.25)'
         }}
       />
 
@@ -496,8 +431,7 @@ function BowlingPin({
           borderRadius: '35% 35% 48% 48%',
           background:
             'linear-gradient(90deg, #eee5d4, #ffffff 48%, #e8dfcf)',
-          border:
-            '1px solid rgba(123, 92, 48, 0.25)'
+          border: '1px solid rgba(123, 92, 48, 0.25)'
         }}
       />
 
@@ -539,47 +473,16 @@ function BowlingAnimation() {
         borderRadius: '18px',
         background:
           'linear-gradient(180deg, #173b36 0%, #173b36 35%, #c99a55 36%, #e0b875 100%)',
-        border:
-          '1px solid rgba(181, 150, 88, 0.42)',
-        boxShadow:
-          '0 12px 30px rgba(0, 0, 0, 0.18)'
+        border: '1px solid rgba(181, 150, 88, 0.42)',
+        boxShadow: '0 12px 30px rgba(0, 0, 0, 0.18)'
       }}
       aria-label="Bowling ball knocking over bowling pins"
     >
-      <BowlingPin
-        left="68%"
-        delay={0}
-        rotate={-70}
-        x={-25}
-      />
-
-      <BowlingPin
-        left="74%"
-        delay={0.04}
-        rotate={66}
-        x={27}
-      />
-
-      <BowlingPin
-        left="80%"
-        delay={0.08}
-        rotate={82}
-        x={35}
-      />
-
-      <BowlingPin
-        left="71%"
-        delay={0.02}
-        rotate={-82}
-        x={-38}
-      />
-
-      <BowlingPin
-        left="77%"
-        delay={0.06}
-        rotate={74}
-        x={42}
-      />
+      <BowlingPin left="68%" delay={0} rotate={-70} x={-25} />
+      <BowlingPin left="74%" delay={0.04} rotate={66} x={27} />
+      <BowlingPin left="80%" delay={0.08} rotate={82} x={35} />
+      <BowlingPin left="71%" delay={0.02} rotate={-82} x={-38} />
+      <BowlingPin left="77%" delay={0.06} rotate={74} x={42} />
 
       <motion.div
         initial={{
@@ -607,8 +510,7 @@ function BowlingAnimation() {
           borderRadius: '50%',
           background:
             'radial-gradient(circle at 34% 28%, #586983 0 7%, #25344d 13%, #111827 70%)',
-          boxShadow:
-            '4px 8px 12px rgba(0, 0, 0, 0.38)'
+          boxShadow: '4px 8px 12px rgba(0, 0, 0, 0.38)'
         }}
       >
         <span
@@ -653,22 +555,15 @@ function BowlingAnimation() {
 }
 
 function HundredAnimation({ onClose }) {
-  const confetti =
-    Array.from({ length: 24 })
+  const confetti = Array.from({ length: 24 })
 
   return (
     <motion.button
       type="button"
       onClick={onClose}
-      initial={{
-        opacity: 0
-      }}
-      animate={{
-        opacity: 1
-      }}
-      transition={{
-        duration: 0.5
-      }}
+      initial={{ opacity: 0 }}
+      animate={{ opacity: 1 }}
+      transition={{ duration: 0.5 }}
       style={{
         appearance: 'none',
         width: '100%',
@@ -676,8 +571,7 @@ function HundredAnimation({ onClose }) {
         position: 'relative',
         overflow: 'hidden',
         cursor: 'pointer',
-        border:
-          '3px solid rgba(226, 188, 89, 0.72)',
+        border: '3px solid rgba(226, 188, 89, 0.72)',
         borderRadius: '30px',
         background:
           'radial-gradient(circle at center, #fff8df 0%, #f5e7c2 48%, #dbc081 100%)',
@@ -688,8 +582,7 @@ function HundredAnimation({ onClose }) {
     >
       {confetti.map((_, index) => {
         const angle =
-          (Math.PI * 2 * index) /
-          confetti.length
+          (Math.PI * 2 * index) / confetti.length
 
         const distance =
           100 + (index % 5) * 17
@@ -706,17 +599,11 @@ function HundredAnimation({ onClose }) {
             animate={{
               opacity: [0, 1, 0],
               scale: [0, 1, 0.5],
-              x:
-                Math.cos(angle) *
-                distance,
-              y:
-                Math.sin(angle) *
-                distance
+              x: Math.cos(angle) * distance,
+              y: Math.sin(angle) * distance
             }}
             transition={{
-              delay:
-                1.45 +
-                index * 0.02,
+              delay: 1.45 + index * 0.02,
               duration: 1.5,
               repeat: Infinity,
               repeatDelay: 2.1
@@ -757,70 +644,125 @@ function HundredAnimation({ onClose }) {
           justifyContent: 'center'
         }}
       >
-        {['1', '0', '0'].map(
-          (number, index) => (
-            <motion.span
-              key={`${number}-${index}`}
-              initial={{
-                opacity: 0,
-                x:
-                  index === 0
-                    ? -250
-                    : index === 2
-                      ? 250
-                      : 0,
-                y:
-                  index === 1
-                    ? -250
+        {['1', '0', '0'].map((number, index) => (
+          <motion.span
+            key={`${number}-${index}`}
+            initial={{
+              opacity: 0,
+              x:
+                index === 0
+                  ? -250
+                  : index === 2
+                    ? 250
                     : 0,
-                scale: 0.35
-              }}
-              animate={{
-                opacity: 1,
-                x: 0,
-                y: 0,
-                scale:
-                  index === 2
-                    ? [1, 1.08, 1]
-                    : 1
-              }}
-              transition={{
-                delay:
-                  index * 0.38,
-                duration: 0.85,
-                ease: 'backOut',
-                scale:
-                  index === 2
-                    ? {
-                        delay: 1.55,
-                        duration: 1,
-                        repeat: Infinity,
-                        repeatDelay: 2.2
-                      }
-                    : undefined
-              }}
-              style={{
-                display: 'inline-block',
-                color:
-                  index === 1
-                    ? '#27654f'
-                    : '#8f2030',
-                fontFamily:
-                  'Georgia, "Times New Roman", serif',
-                fontSize:
-                  'clamp(100px, 28vw, 210px)',
-                fontWeight: 700,
-                lineHeight: 1,
-                textShadow:
-                  '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
-              }}
-            >
-              {number}
-            </motion.span>
-          )
-        )}
+              y:
+                index === 1
+                  ? -250
+                  : 0,
+              scale: 0.35
+            }}
+            animate={{
+              opacity: 1,
+              x: 0,
+              y: 0,
+              scale:
+                index === 2
+                  ? [1, 1.08, 1]
+                  : 1
+            }}
+            transition={{
+              delay: index * 0.38,
+              duration: 0.85,
+              ease: 'backOut',
+              scale:
+                index === 2
+                  ? {
+                      delay: 1.55,
+                      duration: 1,
+                      repeat: Infinity,
+                      repeatDelay: 2.2
+                    }
+                  : undefined
+            }}
+            style={{
+              display: 'inline-block',
+              color:
+                index === 1
+                  ? '#27654f'
+                  : '#8f2030',
+              fontFamily:
+                'Georgia, "Times New Roman", serif',
+              fontSize:
+                'clamp(100px, 28vw, 210px)',
+              fontWeight: 700,
+              lineHeight: 1,
+              textShadow:
+                '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
+            }}
+          >
+            {number}
+          </motion.span>
+        ))}
       </div>
     </motion.button>
+  )
+}
+
+function GoldenArches() {
+  return (
+    <div
+      aria-hidden="true"
+      style={{
+        position: 'absolute',
+        left: '50%',
+        top: '52%',
+        width: '360px',
+        height: '330px',
+        transform: 'translate(-50%, -50%)',
+        opacity: 0.2,
+        pointerEvents: 'none'
+      }}
+    >
+      <div
+        style={{
+          position: 'absolute',
+          left: '14px',
+          top: '6px',
+          width: '164px',
+          height: '300px',
+          border: '36px solid #ffc72c',
+          borderBottom: '0',
+          borderRadius: '95px 95px 0 0',
+          transform: 'rotate(-4deg)'
+        }}
+      />
+
+      <div
+        style={{
+          position: 'absolute',
+          right: '14px',
+          top: '6px',
+          width: '164px',
+          height: '300px',
+          border: '36px solid #ffc72c',
+          borderBottom: '0',
+          borderRadius: '95px 95px 0 0',
+          transform: 'rotate(4deg)'
+        }}
+      />
+
+      <div
+        style={{
+          position: 'absolute',
+          left: '50%',
+          top: '118px',
+          width: '38px',
+          height: '188px',
+          transform: 'translateX(-50%)',
+          background: '#ffc72c'
+        }}
+      />
+    </div>
   )
 }
 
@@ -830,40 +772,17 @@ function McDonaldsContent({ day }) {
       className="day-content"
       style={{
         position: 'relative',
-        minHeight: '420px',
+        minHeight: '440px',
         overflow: 'hidden',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
         borderRadius: '20px',
         background:
-          'linear-gradient(145deg, rgba(151, 28, 37, 0.08), rgba(226, 188, 89, 0.16))'
+          'linear-gradient(145deg, rgba(151, 28, 37, 0.09), rgba(226, 188, 89, 0.15))'
       }}
     >
-      <div
-        aria-hidden="true"
-        style={{
-          position: 'absolute',
-          left: '50%',
-          top: '44%',
-          transform:
-            'translate(-50%, -50%) scaleX(1.18)',
-          color: '#f5bd1f',
-          fontFamily:
-            'Arial Black, Arial, Helvetica, sans-serif',
-          fontSize:
-            'clamp(260px, 70vw, 470px)',
-          fontWeight: 900,
-          lineHeight: 0.8,
-          opacity: 0.17,
-          userSelect: 'none',
-          pointerEvents: 'none',
-          textShadow:
-            '0 8px 20px rgba(137, 27, 38, 0.15)'
-        }}
-      >
-        M
-      </div>
+      <GoldenArches />
 
       <div
         className="day-message"
@@ -871,19 +790,17 @@ function McDonaldsContent({ day }) {
           position: 'relative',
           zIndex: 2,
           maxWidth: '430px',
-          padding: '45px 24px',
+          padding: '50px 26px',
           color: '#27372f',
           textShadow:
-            '0 1px 0 rgba(255, 255, 255, 0.9)'
+            '0 1px 2px rgba(255, 255, 255, 0.95)'
         }}
       >
-        {day.paragraphs.map(
-          (paragraph, index) => (
-            <p key={index}>
-              {paragraph}
-            </p>
-          )
-        )}
+        {day.paragraphs.map((paragraph, index) => (
+          <p key={index}>
+            {paragraph}
+          </p>
+        ))}
       </div>
     </div>
   )
@@ -907,13 +824,11 @@ function StandardContent({ day }) {
       )}
 
       <div className="day-message">
-        {day.paragraphs?.map(
-          (paragraph, index) => (
-            <p key={index}>
-              {paragraph}
-            </p>
-          )
-        )}
+        {day.paragraphs?.map((paragraph, index) => (
+          <p key={index}>
+            {paragraph}
+          </p>
+        ))}
 
         {day.link && (
           <p>
@@ -930,8 +845,7 @@ function StandardContent({ day }) {
                 fontSize: '14px',
                 fontWeight: 700,
                 textDecoration: 'none',
-                borderBottom:
-                  '1px solid #b59658',
+                borderBottom: '1px solid #b59658',
                 paddingBottom: '3px'
               }}
             >
@@ -1041,13 +955,10 @@ function SecretCodeMessage() {
 }
 
 export default function App() {
-  const [open, setOpen] =
-    useState(false)
+  const [open, setOpen] = useState(false)
 
   const params =
-    new URLSearchParams(
-      window.location.search
-    )
+    new URLSearchParams(window.location.search)
 
   const giftCode =
     params
@@ -1075,19 +986,13 @@ export default function App() {
           {!open ? (
             <CalendarDoor
               day={currentDayNumber}
-              onOpen={() =>
-                setOpen(true)
-              }
+              onOpen={() => setOpen(true)}
             />
           ) : (
             <OpenDoorContent
-              dayNumber={
-                currentDayNumber
-              }
+              dayNumber={currentDayNumber}
               day={currentDay}
-              onClose={() =>
-                setOpen(false)
-              }
+              onClose={() => setOpen(false)}
             />
           )}
         </AnimatePresence>
