@@ -168,8 +168,65 @@ const calendarDays = {
   },
 
   10: {
+    type: 'image',
+    title: 'I was going to give you a Christmas tree... 🎄',
+    image:
+      `${import.meta.env.BASE_URL}images/day-10-chocolate-christmas-tree.jpg`,
+    imageAlt:
+      'A Christmas-tree-shaped box of Celebrations chocolates',
+    paragraphs: [
+      'Then I remembered they are rather difficult to wrap.',
+      'So I went for the chocolate version instead. 😄',
+      'And with your children’s birthday, I thought they might help you eat it. ❤️'
+    ]
+  },
+
+  11: {
     type: 'poem',
     title: 'Tuuli trehvab Taani Tibu'
+  },
+
+  13: {
+    type: 'image',
+    title: 'Time for another little taste of Danish Christmas. 🇩🇰🎄',
+    image:
+      `${import.meta.env.BASE_URL}images/day-13-danish-christmas-cookies.jpg`,
+    imageAlt:
+      'A green tin of Danish Christmas cookies',
+    paragraphs: [
+      'We eat a lot of these cookies at Christmas, and ideally I should have baked them myself.',
+      'Unfortunately, my Danish heritage apparently didn’t include the necessary baking skills. 😄',
+      'So this box will have to do for now.',
+      'But maybe I can “steal” some homemade ones from my sister and bring them back after Christmas, so you can compare. 🍪❤️'
+    ]
+  },
+
+  17: {
+    type: 'image',
+    title: 'A sauna evening in Võsu?',
+    image:
+      `${import.meta.env.BASE_URL}images/day-17-northern-lights.jpg`,
+    imageAlt:
+      'Northern Lights over the water near Võsu',
+    paragraphs: [
+      'If I was lucky enough to match with you, maybe I’m lucky enough to make this happen again too. 😄',
+      'Sauna, a cold trip outside, and if the sky decides to cooperate, maybe even a Northern Lights show.',
+      'Worth a try? ❤️'
+    ]
+  },
+
+  19: {
+    type: 'image',
+    title: 'Retro Danish gingerbread',
+    image:
+      `${import.meta.env.BASE_URL}images/day-19-retro-gingerbread.jpg`,
+    imageAlt:
+      'Danish gingerbread from childhood',
+    paragraphs: [
+      'A little more Danish gingerbread. 🇩🇰🎄',
+      'This is what gingerbread looked like when I was a kid.',
+      'So apparently I’m now old enough for my childhood Christmas treats to be considered retro. 😂'
+    ]
   }
 }
 
@@ -185,7 +242,11 @@ const calendarDays = {
   PNC = Day 7
   YBF = Day 8
   VXQ = Day 9
-  TPL = Day 10
+  CBR = Day 10
+  TPL = Day 11
+  DKC = Day 13
+  NJF = Day 17
+  BWS = Day 19
 */
 
 const secretLinks = {
@@ -198,7 +259,11 @@ const secretLinks = {
   PNC: 7,
   YBF: 8,
   VXQ: 9,
-  TPL: 10
+  CBR: 10,
+  TPL: 11,
+  DKC: 13,
+  NJF: 17,
+  BWS: 19
 }
 
 function ChristmasDecorations() {
