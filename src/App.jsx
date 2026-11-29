@@ -194,10 +194,21 @@ const calendarDays = {
     imageAlt:
       'A green tin of Danish Christmas cookies',
     paragraphs: [
-      'We eat a lot of these cookies at Christmas, and ideally I should have baked them myself.',
+      'In Denmark we eat a lot of these cookies at Christmas, and ideally I should have baked them myself.',
       'Unfortunately, my Danish heritage apparently didn’t include the necessary baking skills. 😄',
       'So this box will have to do for now.',
       'But maybe I can “steal” some homemade ones from my sister and bring them back after Christmas, so you can compare. 🍪❤️'
+    ]
+  },
+
+  16: {
+    type: 'mcdonalds',
+    title: 'A date at our favourite restaurant. 🍔🍟',
+    paragraphs: [
+      'I think we can agree that McDonald’s is the correct choice.',
+      'The only difference is that you were clever enough to arrange your life with a McDonald’s close to both home and work.',
+      'I apparently forgot to consider that when choosing where to live. 😄',
+      'You choose when and where. I’m in. ❤️'
     ]
   },
 
@@ -245,6 +256,7 @@ const calendarDays = {
   CBR = Day 10
   TPL = Day 11
   DKC = Day 13
+  MCD = Day 16
   NJF = Day 17
   BWS = Day 19
 */
@@ -262,6 +274,7 @@ const secretLinks = {
   CBR: 10,
   TPL: 11,
   DKC: 13,
+  MCD: 16,
   NJF: 17,
   BWS: 19
 }
@@ -533,18 +546,6 @@ function BowlingAnimation() {
       }}
       aria-label="Bowling ball knocking over bowling pins"
     >
-      <div
-        style={{
-          position: 'absolute',
-          left: 0,
-          right: 0,
-          bottom: '23px',
-          height: '8px',
-          background:
-            'rgba(107, 65, 24, 0.28)'
-        }}
-      />
-
       <BowlingPin
         left="68%"
         delay={0}
@@ -823,6 +824,71 @@ function HundredAnimation({ onClose }) {
   )
 }
 
+function McDonaldsContent({ day }) {
+  return (
+    <div
+      className="day-content"
+      style={{
+        position: 'relative',
+        minHeight: '420px',
+        overflow: 'hidden',
+        display: 'flex',
+        alignItems: 'center',
+        justifyContent: 'center',
+        borderRadius: '20px',
+        background:
+          'linear-gradient(145deg, rgba(151, 28, 37, 0.08), rgba(226, 188, 89, 0.16))'
+      }}
+    >
+      <div
+        aria-hidden="true"
+        style={{
+          position: 'absolute',
+          left: '50%',
+          top: '44%',
+          transform:
+            'translate(-50%, -50%) scaleX(1.18)',
+          color: '#f5bd1f',
+          fontFamily:
+            'Arial Black, Arial, Helvetica, sans-serif',
+          fontSize:
+            'clamp(260px, 70vw, 470px)',
+          fontWeight: 900,
+          lineHeight: 0.8,
+          opacity: 0.17,
+          userSelect: 'none',
+          pointerEvents: 'none',
+          textShadow:
+            '0 8px 20px rgba(137, 27, 38, 0.15)'
+        }}
+      >
+        M
+      </div>
+
+      <div
+        className="day-message"
+        style={{
+          position: 'relative',
+          zIndex: 2,
+          maxWidth: '430px',
+          padding: '45px 24px',
+          color: '#27372f',
+          textShadow:
+            '0 1px 0 rgba(255, 255, 255, 0.9)'
+        }}
+      >
+        {day.paragraphs.map(
+          (paragraph, index) => (
+            <p key={index}>
+              {paragraph}
+            </p>
+          )
+        )}
+      </div>
+    </div>
+  )
+}
+
 function StandardContent({ day }) {
   return (
     <div className="day-content">
@@ -928,6 +994,8 @@ function OpenDoorContent({
 
       {day.type === 'poem' ? (
         <PoemContent />
+      ) : day.type === 'mcdonalds' ? (
+        <McDonaldsContent day={day} />
       ) : (
         <StandardContent day={day} />
       )}
