@@ -63,7 +63,8 @@ const calendarDays = {
   1: {
     type: 'image',
     title: 'Happy 1st of December, Teele 🎄',
-    image: `${import.meta.env.BASE_URL}images/day-01-christmas-rose.jpg`,
+    image:
+      `${import.meta.env.BASE_URL}images/day-01-christmas-rose.jpg`,
     imageAlt: 'A Christmas rose',
     paragraphs: [
       'Just a little something to start December with.',
@@ -75,7 +76,8 @@ const calendarDays = {
   2: {
     type: 'image',
     title: 'A little something for 2027... ❤️',
-    image: `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
+    image:
+      `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
     imageAlt: 'Reute Restoran in Võsu',
     paragraphs: [
       'I’m hoping that sometime next year I might manage to tempt you to Võsu.',
@@ -99,7 +101,8 @@ const calendarDays = {
   4: {
     type: 'image',
     title: 'Danish gingerbread',
-    image: `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
+    image:
+      `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
       'You’ve tried Estonian gingerbread and Finnish gingerbread.',
@@ -113,46 +116,77 @@ const calendarDays = {
     type: 'hundred'
   },
 
+  6: {
+    type: 'image',
+    title: 'Sig det med hjerter ❤️',
+    image:
+      `${import.meta.env.BASE_URL}images/day-06-danish-christmas-heart.jpg`,
+    imageAlt:
+      'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
+    paragraphs: [
+      'There isn’t really a good English expression for this, so you’ll get it in Danish:',
+      '“Sig det med hjerter.” ❤️',
+      'A traditional Danish Christmas tree has woven Christmas hearts as decorations. 🇩🇰🎄',
+      'I couldn’t find one, and making one myself looked slightly too ambitious... 😄',
+      'So I found the next best thing:',
+      'a heart you get to build yourself. ❤️'
+    ]
+  },
+
+  7: {
+    type: 'image',
+    title: 'A walk to Käsmu for an ice cream? 🍦',
+    image:
+      `${import.meta.env.BASE_URL}images/day-07-kasmu-collage.jpg`,
+    imageAlt:
+      'Käsmu shop and the harbour in Käsmu',
+    paragraphs: [
+      'From Võsu to Käsmu and back again.',
+      'Walking... or maybe running. 😄',
+      'The important part is that there’s ice cream at the other end.'
+    ]
+  },
+
+  8: {
+    type: 'message',
+    title: 'Maybe it’s time for some flowers. 💐❤️',
+    paragraphs: [
+      'There’s just one small problem...',
+      'apparently “somewhere in Estonia, please deliver to Teele” isn’t quite enough information. 😄',
+      'So if you’re willing to trust me with your address, some flowers might find their way to you.',
+      'P.S. A time when you’re actually home might also be useful, so the poor delivery guy doesn’t make the trip for nothing. 😄'
+    ]
+  },
+
   9: {
     type: 'message',
-    title: 'An environmentally friendly present',
+    title: 'Today is an environmentally friendly day. 🌍🎄',
     paragraphs: [
-      'Good news! Today I’m saving the planet. 🌍😇',
-      'I have bravely decided not to buy you yet another useless Christmas present.',
-      'Instead, today’s gift is one warm Christmas thought from me. ❤️',
-      'You’re welcome. 😂'
+      'Instead of buying you yet another hopelessly useless thing, I’ve decided to save the environment from the production of one more unnecessary plastic thing from China. 😇',
+      'So today you’ll just have to “settle” for some warm and loving Christmas thoughts from me. ❤️'
     ]
   },
 
   10: {
     type: 'poem',
     title: 'Tuuli trehvab Taani Tibu'
-  },
-
-  17: {
-    type: 'image',
-    title: 'A sauna evening in Võsu?',
-    image: `${import.meta.env.BASE_URL}images/day-17-northern-lights.jpg`,
-    imageAlt: 'Northern Lights over the water near Võsu',
-    paragraphs: [
-      'If I was lucky enough to match with you, maybe I’m lucky enough to make this happen again too. 😄',
-      'Sauna, a cold trip outside, and if the sky decides to cooperate, maybe even a Northern Lights show.',
-      'Worth a try? ❤️'
-    ]
-  },
-
-  19: {
-    type: 'image',
-    title: 'Retro Danish gingerbread',
-    image: `${import.meta.env.BASE_URL}images/day-19-retro-gingerbread.jpg`,
-    imageAlt: 'Danish gingerbread from childhood',
-    paragraphs: [
-      'A little more Danish gingerbread. 🇩🇰🎄',
-      'This is what gingerbread looked like when I was a kid.',
-      'So apparently I’m now old enough for my childhood Christmas treats to be considered retro. 😂'
-    ]
   }
 }
+
+/*
+  Secret links:
+
+  RQS = Day 1
+  MFD = Day 2
+  ZKP = Day 3
+  KRM = Day 4
+  XHT = Day 5
+  GLV = Day 6
+  PNC = Day 7
+  YBF = Day 8
+  VXQ = Day 9
+  TPL = Day 10
+*/
 
 const secretLinks = {
   RQS: 1,
@@ -160,10 +194,11 @@ const secretLinks = {
   ZKP: 3,
   KRM: 4,
   XHT: 5,
+  GLV: 6,
+  PNC: 7,
+  YBF: 8,
   VXQ: 9,
-  TPL: 10,
-  NJF: 17,
-  BWS: 19
+  TPL: 10
 }
 
 function ChristmasDecorations() {
@@ -171,7 +206,10 @@ function ChristmasDecorations() {
     <>
       <div className="door-border" />
 
-      <div className="christmas-garland" aria-hidden="true">
+      <div
+        className="christmas-garland"
+        aria-hidden="true"
+      >
         <div className="garland-branch garland-left" />
         <div className="garland-branch garland-middle" />
         <div className="garland-branch garland-right" />
@@ -182,14 +220,20 @@ function ChristmasDecorations() {
         <span className="ornament ornament-gold-two" />
       </div>
 
-      <div className="door-hinges" aria-hidden="true">
+      <div
+        className="door-hinges"
+        aria-hidden="true"
+      >
         <span className="hinge hinge-one" />
         <span className="hinge hinge-two" />
         <span className="hinge hinge-three" />
       </div>
 
       <div className="upper-door-panel">
-        <div className="christmas-wreath" aria-hidden="true">
+        <div
+          className="christmas-wreath"
+          aria-hidden="true"
+        >
           <span className="wreath-berry berry-one" />
           <span className="wreath-berry berry-two" />
           <span className="wreath-berry berry-three" />
@@ -211,17 +255,26 @@ function ChristmasDecorations() {
         </p>
       </div>
 
-      <div className="door-knob" aria-hidden="true">
+      <div
+        className="door-knob"
+        aria-hidden="true"
+      >
         <span className="knob-highlight" />
       </div>
 
-      <div className="holly holly-left" aria-hidden="true">
+      <div
+        className="holly holly-left"
+        aria-hidden="true"
+      >
         <span className="holly-leaf leaf-one" />
         <span className="holly-leaf leaf-two" />
         <span className="holly-berry" />
       </div>
 
-      <div className="holly holly-right" aria-hidden="true">
+      <div
+        className="holly holly-right"
+        aria-hidden="true"
+      >
         <span className="holly-leaf leaf-one" />
         <span className="holly-leaf leaf-two" />
         <span className="holly-berry" />
@@ -235,14 +288,22 @@ function CalendarDoor({ day, onOpen }) {
     <motion.button
       key={`door-${day}`}
       className="calendar-door"
-      initial={{ opacity: 0, scale: 0.96 }}
-      animate={{ opacity: 1, scale: 1 }}
+      initial={{
+        opacity: 0,
+        scale: 0.96
+      }}
+      animate={{
+        opacity: 1,
+        scale: 1
+      }}
       exit={{
         rotateY: -85,
         opacity: 0,
         transformOrigin: 'left center'
       }}
-      transition={{ duration: 0.65 }}
+      transition={{
+        duration: 0.65
+      }}
       onClick={onOpen}
       aria-label={`Open door ${day}`}
     >
@@ -255,9 +316,14 @@ function CalendarDoor({ day, onOpen }) {
           <span className="heading-line" />
         </div>
 
-        <div className="door-number">{day}</div>
+        <div className="door-number">
+          {day}
+        </div>
 
-        <div className="door-stars" aria-hidden="true">
+        <div
+          className="door-stars"
+          aria-hidden="true"
+        >
           <span className="star star-one">✦</span>
           <span className="star star-two">✦</span>
           <span className="star star-three">✦</span>
@@ -278,7 +344,10 @@ function PoemContent() {
   return (
     <div className="poem">
       {poem.map((verse, verseIndex) => (
-        <div className="verse" key={verseIndex}>
+        <div
+          className="verse"
+          key={verseIndex}
+        >
           {verse.map((line, lineIndex) => (
             <p key={lineIndex}>
               {line}
@@ -290,7 +359,12 @@ function PoemContent() {
   )
 }
 
-function BowlingPin({ left, delay, rotate, x }) {
+function BowlingPin({
+  left,
+  delay,
+  rotate,
+  x
+}) {
   return (
     <motion.div
       initial={{
@@ -329,7 +403,8 @@ function BowlingPin({ left, delay, rotate, x }) {
           height: '15px',
           borderRadius: '50% 50% 35% 35%',
           background: '#fffaf0',
-          border: '1px solid rgba(123, 92, 48, 0.25)'
+          border:
+            '1px solid rgba(123, 92, 48, 0.25)'
         }}
       />
 
@@ -343,7 +418,8 @@ function BowlingPin({ left, delay, rotate, x }) {
           borderRadius: '35% 35% 48% 48%',
           background:
             'linear-gradient(90deg, #eee5d4, #ffffff 48%, #e8dfcf)',
-          border: '1px solid rgba(123, 92, 48, 0.25)'
+          border:
+            '1px solid rgba(123, 92, 48, 0.25)'
         }}
       />
 
@@ -385,9 +461,12 @@ function BowlingAnimation() {
         borderRadius: '18px',
         background:
           'linear-gradient(180deg, #173b36 0%, #173b36 35%, #c99a55 36%, #e0b875 100%)',
-        border: '1px solid rgba(181, 150, 88, 0.42)',
-        boxShadow: '0 12px 30px rgba(0, 0, 0, 0.18)'
+        border:
+          '1px solid rgba(181, 150, 88, 0.42)',
+        boxShadow:
+          '0 12px 30px rgba(0, 0, 0, 0.18)'
       }}
+      aria-label="Bowling ball knocking over bowling pins"
     >
       <div
         style={{
@@ -396,7 +475,8 @@ function BowlingAnimation() {
           right: 0,
           bottom: '23px',
           height: '8px',
-          background: 'rgba(107, 65, 24, 0.28)'
+          background:
+            'rgba(107, 65, 24, 0.28)'
         }}
       />
 
@@ -461,9 +541,24 @@ function BowlingAnimation() {
           borderRadius: '50%',
           background:
             'radial-gradient(circle at 34% 28%, #586983 0 7%, #25344d 13%, #111827 70%)',
-          boxShadow: '4px 8px 12px rgba(0, 0, 0, 0.38)'
+          boxShadow:
+            '4px 8px 12px rgba(0, 0, 0, 0.38)'
         }}
-      />
+      >
+        <span
+          style={{
+            position: 'absolute',
+            left: '19px',
+            top: '14px',
+            width: '6px',
+            height: '6px',
+            borderRadius: '50%',
+            background: '#050a12',
+            boxShadow:
+              '10px 3px 0 #050a12, 4px 11px 0 #050a12'
+          }}
+        />
+      </motion.div>
 
       <motion.div
         animate={{
@@ -492,15 +587,22 @@ function BowlingAnimation() {
 }
 
 function HundredAnimation({ onClose }) {
-  const pieces = Array.from({ length: 24 })
+  const confetti =
+    Array.from({ length: 24 })
 
   return (
     <motion.button
       type="button"
       onClick={onClose}
-      initial={{ opacity: 0 }}
-      animate={{ opacity: 1 }}
-      transition={{ duration: 0.5 }}
+      initial={{
+        opacity: 0
+      }}
+      animate={{
+        opacity: 1
+      }}
+      transition={{
+        duration: 0.5
+      }}
       style={{
         appearance: 'none',
         width: '100%',
@@ -508,7 +610,8 @@ function HundredAnimation({ onClose }) {
         position: 'relative',
         overflow: 'hidden',
         cursor: 'pointer',
-        border: '3px solid rgba(226, 188, 89, 0.72)',
+        border:
+          '3px solid rgba(226, 188, 89, 0.72)',
         borderRadius: '30px',
         background:
           'radial-gradient(circle at center, #fff8df 0%, #f5e7c2 48%, #dbc081 100%)',
@@ -517,9 +620,13 @@ function HundredAnimation({ onClose }) {
       }}
       aria-label="100"
     >
-      {pieces.map((_, index) => {
-        const angle = (Math.PI * 2 * index) / pieces.length
-        const distance = 100 + (index % 5) * 17
+      {confetti.map((_, index) => {
+        const angle =
+          (Math.PI * 2 * index) /
+          confetti.length
+
+        const distance =
+          100 + (index % 5) * 17
 
         return (
           <motion.span
@@ -533,11 +640,17 @@ function HundredAnimation({ onClose }) {
             animate={{
               opacity: [0, 1, 0],
               scale: [0, 1, 0.5],
-              x: Math.cos(angle) * distance,
-              y: Math.sin(angle) * distance
+              x:
+                Math.cos(angle) *
+                distance,
+              y:
+                Math.sin(angle) *
+                distance
             }}
             transition={{
-              delay: 1.45 + index * 0.02,
+              delay:
+                1.45 +
+                index * 0.02,
               duration: 1.5,
               repeat: Infinity,
               repeatDelay: 2.1
@@ -546,9 +659,18 @@ function HundredAnimation({ onClose }) {
               position: 'absolute',
               left: '50%',
               top: '50%',
-              width: index % 3 === 0 ? '11px' : '7px',
-              height: index % 3 === 0 ? '11px' : '7px',
-              borderRadius: index % 2 === 0 ? '50%' : '2px',
+              width:
+                index % 3 === 0
+                  ? '11px'
+                  : '7px',
+              height:
+                index % 3 === 0
+                  ? '11px'
+                  : '7px',
+              borderRadius:
+                index % 2 === 0
+                  ? '50%'
+                  : '2px',
               background:
                 index % 3 === 0
                   ? '#a82032'
@@ -569,100 +691,68 @@ function HundredAnimation({ onClose }) {
           justifyContent: 'center'
         }}
       >
-        <motion.span
-          initial={{
-            x: -250,
-            opacity: 0
-          }}
-          animate={{
-            x: 0,
-            opacity: 1
-          }}
-          transition={{
-            duration: 0.8,
-            ease: 'backOut'
-          }}
-          style={{
-            color: '#8f2030',
-            fontFamily: 'Georgia, "Times New Roman", serif',
-            fontSize: 'clamp(100px, 28vw, 210px)',
-            fontWeight: 700,
-            lineHeight: 1,
-            textShadow:
-              '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
-          }}
-        >
-          1
-        </motion.span>
-
-        <motion.span
-          initial={{
-            y: -250,
-            opacity: 0,
-            scale: 0.3
-          }}
-          animate={{
-            y: 0,
-            opacity: 1,
-            scale: [0.3, 1.15, 1]
-          }}
-          transition={{
-            delay: 0.38,
-            duration: 0.85,
-            ease: 'backOut'
-          }}
-          style={{
-            color: '#27654f',
-            fontFamily: 'Georgia, "Times New Roman", serif',
-            fontSize: 'clamp(100px, 28vw, 210px)',
-            fontWeight: 700,
-            lineHeight: 1,
-            textShadow:
-              '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
-          }}
-        >
-          0
-        </motion.span>
-
-        <motion.span
-          initial={{
-            x: 250,
-            opacity: 0
-          }}
-          animate={{
-            x: 0,
-            opacity: 1,
-            scale: [1, 1.08, 1]
-          }}
-          transition={{
-            x: {
-              delay: 0.72,
-              duration: 0.8,
-              ease: 'backOut'
-            },
-            opacity: {
-              delay: 0.72,
-              duration: 0.4
-            },
-            scale: {
-              delay: 1.55,
-              duration: 1,
-              repeat: Infinity,
-              repeatDelay: 2.2
-            }
-          }}
-          style={{
-            color: '#8f2030',
-            fontFamily: 'Georgia, "Times New Roman", serif',
-            fontSize: 'clamp(100px, 28vw, 210px)',
-            fontWeight: 700,
-            lineHeight: 1,
-            textShadow:
-              '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
-          }}
-        >
-          0
-        </motion.span>
+        {['1', '0', '0'].map(
+          (number, index) => (
+            <motion.span
+              key={`${number}-${index}`}
+              initial={{
+                opacity: 0,
+                x:
+                  index === 0
+                    ? -250
+                    : index === 2
+                      ? 250
+                      : 0,
+                y:
+                  index === 1
+                    ? -250
+                    : 0,
+                scale: 0.35
+              }}
+              animate={{
+                opacity: 1,
+                x: 0,
+                y: 0,
+                scale:
+                  index === 2
+                    ? [1, 1.08, 1]
+                    : 1
+              }}
+              transition={{
+                delay:
+                  index * 0.38,
+                duration: 0.85,
+                ease: 'backOut',
+                scale:
+                  index === 2
+                    ? {
+                        delay: 1.55,
+                        duration: 1,
+                        repeat: Infinity,
+                        repeatDelay: 2.2
+                      }
+                    : undefined
+              }}
+              style={{
+                display: 'inline-block',
+                color:
+                  index === 1
+                    ? '#27654f'
+                    : '#8f2030',
+                fontFamily:
+                  'Georgia, "Times New Roman", serif',
+                fontSize:
+                  'clamp(100px, 28vw, 210px)',
+                fontWeight: 700,
+                lineHeight: 1,
+                textShadow:
+                  '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
+              }}
+            >
+              {number}
+            </motion.span>
+          )
+        )}
       </div>
     </motion.button>
   )
@@ -686,11 +776,13 @@ function StandardContent({ day }) {
       )}
 
       <div className="day-message">
-        {day.paragraphs?.map((paragraph, index) => (
-          <p key={index}>
-            {paragraph}
-          </p>
-        ))}
+        {day.paragraphs?.map(
+          (paragraph, index) => (
+            <p key={index}>
+              {paragraph}
+            </p>
+          )
+        )}
 
         {day.link && (
           <p>
@@ -702,11 +794,13 @@ function StandardContent({ day }) {
                 display: 'inline-block',
                 marginTop: '5px',
                 color: '#8c292e',
-                fontFamily: 'Arial, Helvetica, sans-serif',
+                fontFamily:
+                  'Arial, Helvetica, sans-serif',
                 fontSize: '14px',
                 fontWeight: 700,
                 textDecoration: 'none',
-                borderBottom: '1px solid #b59658',
+                borderBottom:
+                  '1px solid #b59658',
                 paddingBottom: '3px'
               }}
             >
@@ -726,7 +820,9 @@ function OpenDoorContent({
 }) {
   if (day.type === 'hundred') {
     return (
-      <HundredAnimation onClose={onClose} />
+      <HundredAnimation
+        onClose={onClose}
+      />
     )
   }
 
@@ -749,7 +845,9 @@ function OpenDoorContent({
         y: 15,
         scale: 0.98
       }}
-      transition={{ duration: 0.6 }}
+      transition={{
+        duration: 0.6
+      }}
     >
       <header className="poem-header">
         <p className="door-label">
@@ -796,7 +894,10 @@ function SecretCodeMessage() {
         </header>
 
         <div className="day-message">
-          <p>Nice try. 😄</p>
+          <p>
+            Nice try. 😄
+          </p>
+
           <p>
             You’ll have to wait for your next Christmas surprise.
           </p>
@@ -807,10 +908,13 @@ function SecretCodeMessage() {
 }
 
 export default function App() {
-  const [open, setOpen] = useState(false)
+  const [open, setOpen] =
+    useState(false)
 
   const params =
-    new URLSearchParams(window.location.search)
+    new URLSearchParams(
+      window.location.search
+    )
 
   const giftCode =
     params
@@ -838,13 +942,19 @@ export default function App() {
           {!open ? (
             <CalendarDoor
               day={currentDayNumber}
-              onOpen={() => setOpen(true)}
+              onOpen={() =>
+                setOpen(true)
+              }
             />
           ) : (
             <OpenDoorContent
-              dayNumber={currentDayNumber}
+              dayNumber={
+                currentDayNumber
+              }
               day={currentDay}
-              onClose={() => setOpen(false)}
+              onClose={() =>
+                setOpen(false)
+              }
             />
           )}
         </AnimatePresence>
