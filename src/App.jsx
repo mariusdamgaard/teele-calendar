@@ -114,10 +114,48 @@ const calendarDays = {
   },
 
   6: {
+    type: 'message',
+    title: 'Today is an environmentally friendly day. 🌍🎄',
+    paragraphs: [
+      'Instead of buying you yet another hopelessly useless thing, I’ve decided to save the environment from the production of one more unnecessary plastic thing from China. 😇',
+      'So today you’ll just have to “settle” for some warm and loving Christmas thoughts from me. ❤️'
+    ]
+  },
+
+  7: {
+    type: 'image',
+    title: 'After another lovely Sunday together... ❤️',
+    image: `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
+    imageAlt: 'Reute Restoran in Võsu',
+    paragraphs: [
+      'I’m starting to hope that one day I might manage to tempt you all the way to Võsu. 😊',
+      'And if I succeed, perhaps I can also tempt you into joining me for a romantic dinner at Reute.',
+      'No date, no deadline. Just an invitation waiting for the right evening. ❤️'
+    ],
+    link: {
+      text: 'Curious about the place? Have a look at Reute Restoran ↗',
+      url: 'https://reute.ee/reute-restoran/'
+    }
+  },
+
+  8: {
+    type: 'message',
+    title: 'Maybe it’s time for some real flowers. 💐❤️',
+    paragraphs: [
+      'The LEGO flowers were cute, but I’m starting to think that someone as lovely as you deserves a slightly more impressive bouquet. 😊',
+      'So perhaps it’s time to upgrade to the real thing.',
+      'There’s just one small problem... apparently “somewhere in Tallinn, please deliver to Teele” isn’t quite enough information. 😄',
+      'So if you’re willing to trust me with your address, I’ll see what I can arrange.',
+      'P.S. A time when you’re actually home might also be useful, so the poor delivery guy doesn’t make the trip for nothing.'
+    ]
+  },
+
+  9: {
     type: 'image',
     title: 'Sig det med hjerter ❤️',
     image: `${import.meta.env.BASE_URL}images/day-06-danish-christmas-heart.jpg`,
-    imageAlt: 'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
+    imageAlt:
+      'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
     paragraphs: [
       'There isn’t really a good English expression for this, so you’ll get it in Danish:',
       '“Sig det med hjerter.” ❤️',
@@ -128,43 +166,12 @@ const calendarDays = {
     ]
   },
 
-  7: {
-    type: 'image',
-    title: 'A walk to Käsmu for an ice cream? 🍦',
-    image: `${import.meta.env.BASE_URL}images/day-07-kasmu-collage.jpg`,
-    imageAlt: 'Käsmu shop and harbour',
-    paragraphs: [
-      'From Võsu to Käsmu and back again.',
-      'Walking... or maybe running. 😄',
-      'The important part is that there’s ice cream at the other end.'
-    ]
-  },
-
-  8: {
-    type: 'message',
-    title: 'Maybe it’s time for some flowers. 💐❤️',
-    paragraphs: [
-      'There’s just one small problem...',
-      'apparently “somewhere in Estonia, please deliver to Teele” isn’t quite enough information. 😄',
-      'So if you’re willing to trust me with your address, some flowers might find their way to you.',
-      'P.S. A time when you’re actually home might also be useful, so the poor delivery guy doesn’t make the trip for nothing. 😄'
-    ]
-  },
-
-  9: {
-    type: 'message',
-    title: 'Today is an environmentally friendly day. 🌍🎄',
-    paragraphs: [
-      'Instead of buying you yet another hopelessly useless thing, I’ve decided to save the environment from the production of one more unnecessary plastic thing from China. 😇',
-      'So today you’ll just have to “settle” for some warm and loving Christmas thoughts from me. ❤️'
-    ]
-  },
-
   10: {
     type: 'image',
     title: 'I was going to give you a Christmas tree... 🎄',
     image: `${import.meta.env.BASE_URL}images/day-10-chocolate-christmas-tree.jpg`,
-    imageAlt: 'Christmas-tree-shaped box of Celebrations chocolates',
+    imageAlt:
+      'A Christmas-tree-shaped box of Celebrations chocolates',
     paragraphs: [
       'Then I remembered they are rather difficult to wrap.',
       'So I went for the chocolate version instead. 😄',
@@ -177,16 +184,24 @@ const calendarDays = {
     title: 'Tuuli trehvab Taani Tibu'
   },
 
-  13: {
+  12: {
     type: 'image',
-    title: 'Time for another little taste of Danish Christmas. 🇩🇰🎄',
-    image: `${import.meta.env.BASE_URL}images/day-13-danish-christmas-cookies.jpg`,
-    imageAlt: 'Danish Christmas cookies',
+    title: 'Danish gingerbread',
+    image: `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
+    imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
-      'In Denmark we eat a lot of these cookies at Christmas, and ideally I should have baked them myself.',
-      'Unfortunately, my Danish heritage apparently didn’t include the necessary baking skills. 😄',
-      'So this box will have to do for now.',
-      'But maybe I can “steal” some homemade ones from my sister and bring them back after Christmas, so you can compare. 🍪❤️'
+      'You’ve tried Estonian gingerbread and Finnish gingerbread.',
+      'Now it’s Denmark’s turn. 🇩🇰🎄',
+      'So today’s little Christmas challenge is three Danish gingerbread houses.',
+      'We can build them, taste them and decide which country wins. ❤️'
+    ]
+  },
+
+  13: {
+    type: 'message',
+    title: 'A little physics experiment. 🧪',
+    paragraphs: [
+      'This door is still under scientific development. 😄'
     ]
   },
 
@@ -226,6 +241,27 @@ const calendarDays = {
   }
 }
 
+/*
+  Hemmelige koder:
+
+  RQS = Dag 1
+  MFD = Dag 2
+  ZKP = Dag 3
+  KRM = Dag 4
+  XHT = Dag 5
+  GLV = Dag 6
+  PNC = Dag 7
+  YBF = Dag 8
+  VXQ = Dag 9
+  CBR = Dag 10
+  TPL = Dag 11
+  FYS = Dag 12
+  DKC = Dag 13
+  MCD = Dag 16
+  NJF = Dag 17
+  BWS = Dag 19
+*/
+
 const secretLinks = {
   RQS: 1,
   MFD: 2,
@@ -238,6 +274,7 @@ const secretLinks = {
   VXQ: 9,
   CBR: 10,
   TPL: 11,
+  FYS: 12,
   DKC: 13,
   MCD: 16,
   NJF: 17,
@@ -358,10 +395,7 @@ function PoemContent() {
   return (
     <div className="poem">
       {poem.map((verse, verseIndex) => (
-        <div
-          className="verse"
-          key={verseIndex}
-        >
+        <div className="verse" key={verseIndex}>
           {verse.map((line, lineIndex) => (
             <p key={lineIndex}>
               {line}
@@ -373,12 +407,7 @@ function PoemContent() {
   )
 }
 
-function BowlingPin({
-  left,
-  delay,
-  rotate,
-  x
-}) {
+function BowlingPin({ left, delay, rotate, x }) {
   return (
     <motion.div
       initial={{
@@ -476,7 +505,6 @@ function BowlingAnimation() {
         border: '1px solid rgba(181, 150, 88, 0.42)',
         boxShadow: '0 12px 30px rgba(0, 0, 0, 0.18)'
       }}
-      aria-label="Bowling ball knocking over bowling pins"
     >
       <BowlingPin left="68%" delay={0} rotate={-70} x={-25} />
       <BowlingPin left="74%" delay={0.04} rotate={66} x={27} />
@@ -512,21 +540,7 @@ function BowlingAnimation() {
             'radial-gradient(circle at 34% 28%, #586983 0 7%, #25344d 13%, #111827 70%)',
           boxShadow: '4px 8px 12px rgba(0, 0, 0, 0.38)'
         }}
-      >
-        <span
-          style={{
-            position: 'absolute',
-            left: '19px',
-            top: '14px',
-            width: '6px',
-            height: '6px',
-            borderRadius: '50%',
-            background: '#050a12',
-            boxShadow:
-              '10px 3px 0 #050a12, 4px 11px 0 #050a12'
-          }}
-        />
-      </motion.div>
+      />
 
       <motion.div
         animate={{
@@ -612,18 +626,10 @@ function HundredAnimation({ onClose }) {
               position: 'absolute',
               left: '50%',
               top: '50%',
-              width:
-                index % 3 === 0
-                  ? '11px'
-                  : '7px',
-              height:
-                index % 3 === 0
-                  ? '11px'
-                  : '7px',
+              width: index % 3 === 0 ? '11px' : '7px',
+              height: index % 3 === 0 ? '11px' : '7px',
               borderRadius:
-                index % 2 === 0
-                  ? '50%'
-                  : '2px',
+                index % 2 === 0 ? '50%' : '2px',
               background:
                 index % 3 === 0
                   ? '#a82032'
@@ -865,9 +871,7 @@ function OpenDoorContent({
 }) {
   if (day.type === 'hundred') {
     return (
-      <HundredAnimation
-        onClose={onClose}
-      />
+      <HundredAnimation onClose={onClose} />
     )
   }
 
@@ -890,9 +894,7 @@ function OpenDoorContent({
         y: 15,
         scale: 0.98
       }}
-      transition={{
-        duration: 0.6
-      }}
+      transition={{ duration: 0.6 }}
     >
       <header className="poem-header">
         <p className="door-label">
