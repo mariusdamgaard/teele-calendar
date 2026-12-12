@@ -4,6 +4,10 @@ import { Gift, Snowflake } from 'lucide-react'
 
 const base = import.meta.env.BASE_URL
 
+// =====================================================
+// POEM - COMPLETE 9 VERSES
+// =====================================================
+
 const poem = [
   [
     'Taani Tibu tries Tinder,',
@@ -61,10 +65,41 @@ const poem = [
   ]
 ]
 
+// =====================================================
+// SHARED TEXTS
+// =====================================================
+
 const reuteLink = {
   text: 'Curious about the place? Have a look at Reute Restoran ↗',
   url: 'https://reute.ee/reute-restoran/'
 }
+
+const gingerbreadText = [
+  'You’ve tried Estonian gingerbread and Finnish gingerbread.',
+  'Now it’s Denmark’s turn. 🇩🇰🎄',
+  'So today’s little Christmas challenge is three Danish gingerbread houses.',
+  'We can build them, taste them and decide which country wins. ❤️'
+]
+
+const environmentText = [
+  'Instead of buying you yet another hopelessly useless thing, I’ve decided to save the environment from the production of one more unnecessary plastic thing from China. 😇',
+  'So today you’ll just have to “settle” for some warm and loving Christmas thoughts from me. ❤️'
+]
+
+const cookiesText = [
+  'In Denmark we eat a lot of these cookies at Christmas, and ideally I should have baked them myself.',
+  'Unfortunately, my Danish heritage apparently didn’t include the necessary baking skills. 😄',
+  'So this box will have to do for now.',
+  'But maybe I can “steal” some homemade ones from my sister and bring them back after Christmas, so you can compare. 🍪❤️'
+]
+
+const bowlingText = [
+  'You choose the time and the place, and I’ll join you. 😊'
+]
+
+// =====================================================
+// CALENDAR DAYS
+// =====================================================
 
 const calendarDays = {
   1: {
@@ -95,9 +130,7 @@ const calendarDays = {
   3: {
     type: 'bowling',
     title: 'How about a game of bowling? 🎳',
-    paragraphs: [
-      'You choose the time and the place, and I’ll join you. 😊'
-    ]
+    paragraphs: bowlingText
   },
 
   4: {
@@ -105,12 +138,7 @@ const calendarDays = {
     title: 'Danish gingerbread',
     image: `${base}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
-    paragraphs: [
-      'You’ve tried Estonian gingerbread and Finnish gingerbread.',
-      'Now it’s Denmark’s turn. 🇩🇰🎄',
-      'So today’s little Christmas challenge is three Danish gingerbread houses.',
-      'We can build them, taste them and decide which country wins. ❤️'
-    ]
+    paragraphs: gingerbreadText
   },
 
   5: {
@@ -120,10 +148,7 @@ const calendarDays = {
   6: {
     type: 'message',
     title: 'Today is an environmentally friendly day. 🌍🎄',
-    paragraphs: [
-      'Instead of buying you yet another hopelessly useless thing, I’ve decided to save the environment from the production of one more unnecessary plastic thing from China. 😇',
-      'So today you’ll just have to “settle” for some warm and loving Christmas thoughts from me. ❤️'
-    ]
+    paragraphs: environmentText
   },
 
   7: {
@@ -155,7 +180,7 @@ const calendarDays = {
     type: 'image',
     title: 'Sig det med hjerter ❤️',
     image: `${base}images/day-06-danish-christmas-heart.jpg`,
-    imageAlt: 'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
+    imageAlt: 'Traditional Danish woven heart and Plus-Plus Christmas heart',
     paragraphs: [
       'There isn’t really a good English expression for this, so you’ll get it in Danish:',
       '“Sig det med hjerter.” ❤️',
@@ -188,12 +213,7 @@ const calendarDays = {
     title: 'Danish gingerbread',
     image: `${base}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
-    paragraphs: [
-      'You’ve tried Estonian gingerbread and Finnish gingerbread.',
-      'Now it’s Denmark’s turn. 🇩🇰🎄',
-      'So today’s little Christmas challenge is three Danish gingerbread houses.',
-      'We can build them, taste them and decide which country wins. ❤️'
-    ]
+    paragraphs: gingerbreadText
   },
 
   13: {
@@ -206,6 +226,20 @@ const calendarDays = {
       'So I’ve decided to make a small investment in your scientific career. 😄',
       'I expect some groundbreaking discoveries!'
     ]
+  },
+
+  14: {
+    type: 'environment',
+    title: 'Today’s environmentally friendly Christmas present. 🌍🎄',
+    paragraphs: environmentText
+  },
+
+  15: {
+    type: 'image',
+    title: 'Time for another little taste of Danish Christmas. 🇩🇰🎄',
+    image: `${base}images/day-13-danish-christmas-cookies.jpg`,
+    imageAlt: 'Danish Christmas cookies',
+    paragraphs: cookiesText
   },
 
   16: {
@@ -231,6 +265,13 @@ const calendarDays = {
     ]
   },
 
+  18: {
+    type: 'bowling',
+    title: 'How about a game of bowling? 🎳',
+    paragraphs: bowlingText
+  },
+
+  // Day 19 is preserved from our earlier version.
   19: {
     type: 'image',
     title: 'Retro Danish gingerbread',
@@ -243,6 +284,10 @@ const calendarDays = {
     ]
   }
 }
+
+// =====================================================
+// SECRET LINKS
+// =====================================================
 
 const secretLinks = {
   RQS: 1,
@@ -258,10 +303,17 @@ const secretLinks = {
   TPL: 11,
   FYS: 12,
   DKC: 13,
+  EKO: 14,
+  CKS: 15,
   MCD: 16,
   NJF: 17,
+  BWL: 18,
   BWS: 19
 }
+
+// =====================================================
+// CHRISTMAS DOOR
+// =====================================================
 
 function ChristmasDecorations() {
   return (
@@ -330,7 +382,6 @@ function ChristmasDecorations() {
 function CalendarDoor({ day, onOpen }) {
   return (
     <motion.button
-      key={`door-${day}`}
       className="calendar-door"
       initial={{ opacity: 0, scale: 0.96 }}
       animate={{ opacity: 1, scale: 1 }}
@@ -352,9 +403,7 @@ function CalendarDoor({ day, onOpen }) {
           <span className="heading-line" />
         </div>
 
-        <div className="door-number">
-          {day}
-        </div>
+        <div className="door-number">{day}</div>
 
         <div className="door-stars" aria-hidden="true">
           <span className="star star-one">✦</span>
@@ -365,13 +414,15 @@ function CalendarDoor({ day, onOpen }) {
 
         <Gift className="gift-icon" />
 
-        <p className="tap-text">
-          Tap to open
-        </p>
+        <p className="tap-text">Tap to open</p>
       </div>
     </motion.button>
   )
 }
+
+// =====================================================
+// POEM CONTENT
+// =====================================================
 
 function PoemContent() {
   return (
@@ -386,6 +437,10 @@ function PoemContent() {
     </div>
   )
 }
+
+// =====================================================
+// BOWLING ANIMATION
+// =====================================================
 
 function BowlingPin({ left, delay, rotate, x }) {
   return (
@@ -407,7 +462,7 @@ function BowlingPin({ left, delay, rotate, x }) {
       style={{
         position: 'absolute',
         left,
-        bottom: '31px',
+        bottom: 31,
         width: 22,
         height: 66,
         transformOrigin: 'center bottom'
@@ -420,7 +475,7 @@ function BowlingPin({ left, delay, rotate, x }) {
           top: 0,
           width: 10,
           height: 15,
-          borderRadius: '50% 50% 35% 35%',
+          borderRadius: '50%',
           background: '#fffaf0'
         }}
       />
@@ -434,7 +489,7 @@ function BowlingPin({ left, delay, rotate, x }) {
           height: 51,
           borderRadius: '35% 35% 48% 48%',
           background:
-            'linear-gradient(90deg, #eee5d4, #ffffff 48%, #e8dfcf)',
+            'linear-gradient(90deg,#eee5d4,#ffffff 48%,#e8dfcf)',
           border: '1px solid rgba(123,92,48,.25)'
         }}
       />
@@ -554,6 +609,10 @@ function BowlingAnimation() {
     </div>
   )
 }
+
+// =====================================================
+// 100 ANIMATION
+// =====================================================
 
 function HundredAnimation({ onClose }) {
   const confetti = Array.from({ length: 24 })
@@ -676,6 +735,167 @@ function HundredAnimation({ onClose }) {
   )
 }
 
+// =====================================================
+// NEW: ENVIRONMENTAL GIFT ANIMATION
+// =====================================================
+
+function EnvironmentAnimation() {
+  return (
+    <div
+      style={{
+        width: '100%',
+        maxWidth: 440,
+        height: 310,
+        margin: '0 auto 30px',
+        position: 'relative',
+        overflow: 'hidden',
+        borderRadius: 18,
+        background:
+          'radial-gradient(circle at 50% 38%, #fff9e7, #e6efd9)',
+        border: '1px solid rgba(181,150,88,.35)',
+        boxShadow: '0 10px 28px rgba(0,0,0,.14)'
+      }}
+      aria-label="An empty Christmas gift box opens and a heart floats out"
+    >
+      {/* Green planet */}
+      <motion.div
+        initial={{ opacity: 0, scale: 0.5 }}
+        animate={{
+          opacity: [0, 0, 1],
+          scale: [0.5, 0.5, 1]
+        }}
+        transition={{
+          duration: 2.5,
+          repeat: Infinity,
+          repeatDelay: 3
+        }}
+        style={{
+          position: 'absolute',
+          top: 28,
+          right: 35,
+          fontSize: 43
+        }}
+      >
+        🌍
+      </motion.div>
+
+      {/* Floating heart */}
+      <motion.div
+        initial={{
+          opacity: 0,
+          y: 100,
+          scale: 0.3
+        }}
+        animate={{
+          opacity: [0, 0, 1, 1, 0],
+          y: [100, 100, 10, -65, -100],
+          scale: [0.3, 0.3, 1, 1.2, 1]
+        }}
+        transition={{
+          duration: 4.5,
+          times: [0, 0.25, 0.48, 0.75, 1],
+          repeat: Infinity,
+          repeatDelay: 1
+        }}
+        style={{
+          position: 'absolute',
+          left: '50%',
+          top: 90,
+          transform: 'translateX(-50%)',
+          fontSize: 57,
+          zIndex: 5
+        }}
+      >
+        ❤️
+      </motion.div>
+
+      {/* Gift box */}
+      <div
+        style={{
+          position: 'absolute',
+          left: '50%',
+          bottom: 43,
+          transform: 'translateX(-50%)',
+          width: 165,
+          height: 115,
+          borderRadius: '0 0 12px 12px',
+          background:
+            'linear-gradient(120deg,#9b1e30,#c93648)',
+          boxShadow: '0 12px 18px rgba(0,0,0,.22)',
+          zIndex: 3
+        }}
+      >
+        <div
+          style={{
+            position: 'absolute',
+            left: '50%',
+            top: 0,
+            bottom: 0,
+            width: 23,
+            transform: 'translateX(-50%)',
+            background: '#e6bd58'
+          }}
+        />
+
+        <div
+          style={{
+            position: 'absolute',
+            left: 0,
+            right: 0,
+            top: 34,
+            height: 19,
+            background: '#e6bd58'
+          }}
+        />
+      </div>
+
+      {/* Opening lid */}
+      <motion.div
+        animate={{
+          rotate: [0, 0, -25, -25, 0],
+          x: [0, 0, -32, -32, 0],
+          y: [0, 0, -35, -35, 0]
+        }}
+        transition={{
+          duration: 4.5,
+          times: [0, 0.18, 0.36, 0.8, 1],
+          repeat: Infinity,
+          repeatDelay: 1
+        }}
+        style={{
+          position: 'absolute',
+          left: '50%',
+          bottom: 153,
+          marginLeft: -91,
+          width: 182,
+          height: 30,
+          borderRadius: 6,
+          background: '#b7293c',
+          border: '2px solid #8e1b2c',
+          transformOrigin: 'left bottom',
+          zIndex: 6
+        }}
+      >
+        <div
+          style={{
+            position: 'absolute',
+            left: '50%',
+            top: 0,
+            bottom: 0,
+            width: 25,
+            transform: 'translateX(-50%)',
+            background: '#e6bd58'
+          }}
+        />
+      </motion.div>
+    </div>
+  )
+}
+
+// =====================================================
+// GOLDEN ARCHES FOR MCDONALD'S
+// =====================================================
+
 function GoldenArches() {
   return (
     <div
@@ -771,6 +991,10 @@ function McDonaldsContent({ day }) {
   )
 }
 
+// =====================================================
+// STANDARD CONTENT
+// =====================================================
+
 function StandardContent({ day }) {
   return (
     <div className="day-content">
@@ -785,6 +1009,8 @@ function StandardContent({ day }) {
       )}
 
       {day.type === 'bowling' && <BowlingAnimation />}
+
+      {day.type === 'environment' && <EnvironmentAnimation />}
 
       <div className="day-message">
         {day.paragraphs?.map((paragraph, index) => (
@@ -818,6 +1044,10 @@ function StandardContent({ day }) {
   )
 }
 
+// =====================================================
+// OPEN DOOR
+// =====================================================
+
 function OpenDoorContent({ dayNumber, day, onClose }) {
   if (day.type === 'hundred') {
     return <HundredAnimation onClose={onClose} />
@@ -825,7 +1055,6 @@ function OpenDoorContent({ dayNumber, day, onClose }) {
 
   return (
     <motion.section
-      key={`content-${dayNumber}`}
       className={`poem-card calendar-content-card ${day.type}-card`}
       initial={{ opacity: 0, y: 20, scale: 0.98 }}
       animate={{ opacity: 1, y: 0, scale: 1 }}
@@ -856,6 +1085,10 @@ function OpenDoorContent({ dayNumber, day, onClose }) {
   )
 }
 
+// =====================================================
+// INVALID CODE
+// =====================================================
+
 function SecretCodeMessage() {
   return (
     <main className="calendar-page">
@@ -879,6 +1112,10 @@ function SecretCodeMessage() {
     </main>
   )
 }
+
+// =====================================================
+// MAIN APP
+// =====================================================
 
 export default function App() {
   const [open, setOpen] = useState(false)
