@@ -2,6 +2,8 @@ import { useState } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import { Gift, Snowflake } from 'lucide-react'
 
+const base = import.meta.env.BASE_URL
+
 const poem = [
   [
     'Taani Tibu tries Tinder,',
@@ -59,11 +61,16 @@ const poem = [
   ]
 ]
 
+const reuteLink = {
+  text: 'Curious about the place? Have a look at Reute Restoran ↗',
+  url: 'https://reute.ee/reute-restoran/'
+}
+
 const calendarDays = {
   1: {
     type: 'image',
     title: 'Happy 1st of December, Teele 🎄',
-    image: `${import.meta.env.BASE_URL}images/day-01-christmas-rose.jpg`,
+    image: `${base}images/day-01-christmas-rose.jpg`,
     imageAlt: 'A Christmas rose',
     paragraphs: [
       'Just a little something to start December with.',
@@ -75,17 +82,14 @@ const calendarDays = {
   2: {
     type: 'image',
     title: 'A little something for 2027... ❤️',
-    image: `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
+    image: `${base}images/day-02-reute.jpg`,
     imageAlt: 'Reute Restoran in Võsu',
     paragraphs: [
       'I’m hoping that sometime next year I might manage to tempt you to Võsu.',
       'And if I do, perhaps I can also tempt you into joining me for a romantic dinner at Reute. 😊',
       'No date, no deadline. Just an invitation waiting for the right evening.'
     ],
-    link: {
-      text: 'Curious about the place? Have a look at Reute Restoran ↗',
-      url: 'https://reute.ee/reute-restoran/'
-    }
+    link: reuteLink
   },
 
   3: {
@@ -99,7 +103,7 @@ const calendarDays = {
   4: {
     type: 'image',
     title: 'Danish gingerbread',
-    image: `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
+    image: `${base}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
       'You’ve tried Estonian gingerbread and Finnish gingerbread.',
@@ -125,17 +129,14 @@ const calendarDays = {
   7: {
     type: 'image',
     title: 'After another lovely Sunday together... ❤️',
-    image: `${import.meta.env.BASE_URL}images/day-02-reute.jpg`,
+    image: `${base}images/day-02-reute.jpg`,
     imageAlt: 'Reute Restoran in Võsu',
     paragraphs: [
       'I’m starting to hope that one day I might manage to tempt you all the way to Võsu. 😊',
       'And if I succeed, perhaps I can also tempt you into joining me for a romantic dinner at Reute.',
       'No date, no deadline. Just an invitation waiting for the right evening. ❤️'
     ],
-    link: {
-      text: 'Curious about the place? Have a look at Reute Restoran ↗',
-      url: 'https://reute.ee/reute-restoran/'
-    }
+    link: reuteLink
   },
 
   8: {
@@ -153,9 +154,8 @@ const calendarDays = {
   9: {
     type: 'image',
     title: 'Sig det med hjerter ❤️',
-    image: `${import.meta.env.BASE_URL}images/day-06-danish-christmas-heart.jpg`,
-    imageAlt:
-      'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
+    image: `${base}images/day-06-danish-christmas-heart.jpg`,
+    imageAlt: 'A traditional Danish woven Christmas heart and a Plus-Plus Christmas heart',
     paragraphs: [
       'There isn’t really a good English expression for this, so you’ll get it in Danish:',
       '“Sig det med hjerter.” ❤️',
@@ -169,9 +169,8 @@ const calendarDays = {
   10: {
     type: 'image',
     title: 'I was going to give you a Christmas tree... 🎄',
-    image: `${import.meta.env.BASE_URL}images/day-10-chocolate-christmas-tree.jpg`,
-    imageAlt:
-      'A Christmas-tree-shaped box of Celebrations chocolates',
+    image: `${base}images/day-10-chocolate-christmas-tree.jpg`,
+    imageAlt: 'Christmas-tree-shaped box of Celebrations chocolates',
     paragraphs: [
       'Then I remembered they are rather difficult to wrap.',
       'So I went for the chocolate version instead. 😄',
@@ -187,7 +186,7 @@ const calendarDays = {
   12: {
     type: 'image',
     title: 'Danish gingerbread',
-    image: `${import.meta.env.BASE_URL}images/day-04-danish-gingerbread.jpg`,
+    image: `${base}images/day-04-danish-gingerbread.jpg`,
     imageAlt: 'Three Danish gingerbread houses',
     paragraphs: [
       'You’ve tried Estonian gingerbread and Finnish gingerbread.',
@@ -198,10 +197,14 @@ const calendarDays = {
   },
 
   13: {
-    type: 'message',
-    title: 'A little physics experiment. 🧪',
+    type: 'image',
+    title: 'Proper science requires proper equipment. 🧪🔬',
+    image: `${base}images/day-13-physics-experiment.jpg`,
+    imageAlt: 'Equipment for a physics experiment',
     paragraphs: [
-      'This door is still under scientific development. 😄'
+      'With a master’s degree and all those years of studying, I think it’s only fair that you have the right equipment for your physics experiments.',
+      'So I’ve decided to make a small investment in your scientific career. 😄',
+      'I expect some groundbreaking discoveries!'
     ]
   },
 
@@ -219,7 +222,7 @@ const calendarDays = {
   17: {
     type: 'image',
     title: 'A sauna evening in Võsu?',
-    image: `${import.meta.env.BASE_URL}images/day-17-northern-lights.jpg`,
+    image: `${base}images/day-17-northern-lights.jpg`,
     imageAlt: 'Northern Lights over the water near Võsu',
     paragraphs: [
       'If I was lucky enough to match with you, maybe I’m lucky enough to make this happen again too. 😄',
@@ -231,7 +234,7 @@ const calendarDays = {
   19: {
     type: 'image',
     title: 'Retro Danish gingerbread',
-    image: `${import.meta.env.BASE_URL}images/day-19-retro-gingerbread.jpg`,
+    image: `${base}images/day-19-retro-gingerbread.jpg`,
     imageAlt: 'Danish gingerbread from childhood',
     paragraphs: [
       'A little more Danish gingerbread. 🇩🇰🎄',
@@ -240,27 +243,6 @@ const calendarDays = {
     ]
   }
 }
-
-/*
-  Hemmelige koder:
-
-  RQS = Dag 1
-  MFD = Dag 2
-  ZKP = Dag 3
-  KRM = Dag 4
-  XHT = Dag 5
-  GLV = Dag 6
-  PNC = Dag 7
-  YBF = Dag 8
-  VXQ = Dag 9
-  CBR = Dag 10
-  TPL = Dag 11
-  FYS = Dag 12
-  DKC = Dag 13
-  MCD = Dag 16
-  NJF = Dag 17
-  BWS = Dag 19
-*/
 
 const secretLinks = {
   RQS: 1,
@@ -394,12 +376,10 @@ function CalendarDoor({ day, onOpen }) {
 function PoemContent() {
   return (
     <div className="poem">
-      {poem.map((verse, verseIndex) => (
-        <div className="verse" key={verseIndex}>
-          {verse.map((line, lineIndex) => (
-            <p key={lineIndex}>
-              {line}
-            </p>
+      {poem.map((verse, i) => (
+        <div className="verse" key={i}>
+          {verse.map((line, j) => (
+            <p key={j}>{line}</p>
           ))}
         </div>
       ))}
@@ -410,11 +390,7 @@ function PoemContent() {
 function BowlingPin({ left, delay, rotate, x }) {
   return (
     <motion.div
-      initial={{
-        rotate: 0,
-        x: 0,
-        y: 0
-      }}
+      initial={{ rotate: 0, x: 0, y: 0 }}
       animate={{
         rotate: [0, 0, rotate],
         x: [0, 0, x],
@@ -432,45 +408,44 @@ function BowlingPin({ left, delay, rotate, x }) {
         position: 'absolute',
         left,
         bottom: '31px',
-        width: '22px',
-        height: '66px',
+        width: 22,
+        height: 66,
         transformOrigin: 'center bottom'
       }}
     >
       <div
         style={{
           position: 'absolute',
-          left: '6px',
+          left: 6,
           top: 0,
-          width: '10px',
-          height: '15px',
+          width: 10,
+          height: 15,
           borderRadius: '50% 50% 35% 35%',
-          background: '#fffaf0',
-          border: '1px solid rgba(123, 92, 48, 0.25)'
+          background: '#fffaf0'
         }}
       />
 
       <div
         style={{
           position: 'absolute',
-          left: '3px',
-          top: '11px',
-          width: '16px',
-          height: '51px',
+          left: 3,
+          top: 11,
+          width: 16,
+          height: 51,
           borderRadius: '35% 35% 48% 48%',
           background:
             'linear-gradient(90deg, #eee5d4, #ffffff 48%, #e8dfcf)',
-          border: '1px solid rgba(123, 92, 48, 0.25)'
+          border: '1px solid rgba(123,92,48,.25)'
         }}
       />
 
       <div
         style={{
           position: 'absolute',
-          left: '3px',
-          top: '21px',
-          width: '16px',
-          height: '5px',
+          left: 3,
+          top: 21,
+          width: 16,
+          height: 5,
           background: '#b52838'
         }}
       />
@@ -478,10 +453,10 @@ function BowlingPin({ left, delay, rotate, x }) {
       <div
         style={{
           position: 'absolute',
-          left: '3px',
-          top: '29px',
-          width: '16px',
-          height: '4px',
+          left: 3,
+          top: 29,
+          width: 16,
+          height: 4,
           background: '#b52838'
         }}
       />
@@ -494,17 +469,18 @@ function BowlingAnimation() {
     <div
       style={{
         width: '100%',
-        maxWidth: '470px',
-        height: '260px',
+        maxWidth: 470,
+        height: 260,
         margin: '0 auto 30px',
         position: 'relative',
         overflow: 'hidden',
-        borderRadius: '18px',
+        borderRadius: 18,
         background:
-          'linear-gradient(180deg, #173b36 0%, #173b36 35%, #c99a55 36%, #e0b875 100%)',
-        border: '1px solid rgba(181, 150, 88, 0.42)',
-        boxShadow: '0 12px 30px rgba(0, 0, 0, 0.18)'
+          'linear-gradient(180deg,#173b36 0%,#173b36 35%,#c99a55 36%,#e0b875 100%)',
+        border: '1px solid rgba(181,150,88,.42)',
+        boxShadow: '0 12px 30px rgba(0,0,0,.18)'
       }}
+      aria-label="Bowling ball knocking over bowling pins"
     >
       <BowlingPin left="68%" delay={0} rotate={-70} x={-25} />
       <BowlingPin left="74%" delay={0.04} rotate={66} x={27} />
@@ -513,10 +489,7 @@ function BowlingAnimation() {
       <BowlingPin left="77%" delay={0.06} rotate={74} x={42} />
 
       <motion.div
-        initial={{
-          x: -90,
-          rotate: 0
-        }}
+        initial={{ x: -90, rotate: 0 }}
         animate={{
           x: [-90, 370, 370],
           rotate: [0, 720, 720]
@@ -531,16 +504,30 @@ function BowlingAnimation() {
         style={{
           position: 'absolute',
           left: '6%',
-          bottom: '29px',
+          bottom: 29,
           zIndex: 4,
-          width: '58px',
-          height: '58px',
+          width: 58,
+          height: 58,
           borderRadius: '50%',
           background:
-            'radial-gradient(circle at 34% 28%, #586983 0 7%, #25344d 13%, #111827 70%)',
-          boxShadow: '4px 8px 12px rgba(0, 0, 0, 0.38)'
+            'radial-gradient(circle at 34% 28%,#586983 0 7%,#25344d 13%,#111827 70%)',
+          boxShadow: '4px 8px 12px rgba(0,0,0,.38)'
         }}
-      />
+      >
+        <span
+          style={{
+            position: 'absolute',
+            left: 19,
+            top: 14,
+            width: 6,
+            height: 6,
+            borderRadius: '50%',
+            background: '#050a12',
+            boxShadow:
+              '10px 3px 0 #050a12, 4px 11px 0 #050a12'
+          }}
+        />
+      </motion.div>
 
       <motion.div
         animate={{
@@ -556,9 +543,9 @@ function BowlingAnimation() {
         style={{
           position: 'absolute',
           right: '16%',
-          bottom: '87px',
+          bottom: 87,
           zIndex: 8,
-          fontSize: '40px'
+          fontSize: 40
         }}
         aria-hidden="true"
       >
@@ -581,25 +568,21 @@ function HundredAnimation({ onClose }) {
       style={{
         appearance: 'none',
         width: '100%',
-        minHeight: '620px',
+        minHeight: 620,
         position: 'relative',
         overflow: 'hidden',
         cursor: 'pointer',
-        border: '3px solid rgba(226, 188, 89, 0.72)',
-        borderRadius: '30px',
+        border: '3px solid rgba(226,188,89,.72)',
+        borderRadius: 30,
         background:
-          'radial-gradient(circle at center, #fff8df 0%, #f5e7c2 48%, #dbc081 100%)',
-        boxShadow:
-          '0 28px 75px rgba(0, 0, 0, 0.48), 0 0 0 5px rgba(215, 177, 83, 0.18)'
+          'radial-gradient(circle at center,#fff8df 0%,#f5e7c2 48%,#dbc081 100%)',
+        boxShadow: '0 28px 75px rgba(0,0,0,.48)'
       }}
       aria-label="100"
     >
       {confetti.map((_, index) => {
-        const angle =
-          (Math.PI * 2 * index) / confetti.length
-
-        const distance =
-          100 + (index % 5) * 17
+        const angle = Math.PI * 2 * index / confetti.length
+        const distance = 100 + (index % 5) * 17
 
         return (
           <motion.span
@@ -626,16 +609,11 @@ function HundredAnimation({ onClose }) {
               position: 'absolute',
               left: '50%',
               top: '50%',
-              width: index % 3 === 0 ? '11px' : '7px',
-              height: index % 3 === 0 ? '11px' : '7px',
-              borderRadius:
-                index % 2 === 0 ? '50%' : '2px',
+              width: index % 3 === 0 ? 11 : 7,
+              height: index % 3 === 0 ? 11 : 7,
+              borderRadius: index % 2 === 0 ? '50%' : 2,
               background:
-                index % 3 === 0
-                  ? '#a82032'
-                  : index % 3 === 1
-                    ? '#d9ad47'
-                    : '#27654f'
+                ['#a82032', '#d9ad47', '#27654f'][index % 3]
             }}
           />
         )
@@ -655,26 +633,15 @@ function HundredAnimation({ onClose }) {
             key={`${number}-${index}`}
             initial={{
               opacity: 0,
-              x:
-                index === 0
-                  ? -250
-                  : index === 2
-                    ? 250
-                    : 0,
-              y:
-                index === 1
-                  ? -250
-                  : 0,
+              x: index === 0 ? -250 : index === 2 ? 250 : 0,
+              y: index === 1 ? -250 : 0,
               scale: 0.35
             }}
             animate={{
               opacity: 1,
               x: 0,
               y: 0,
-              scale:
-                index === 2
-                  ? [1, 1.08, 1]
-                  : 1
+              scale: index === 2 ? [1, 1.08, 1] : 1
             }}
             transition={{
               delay: index * 0.38,
@@ -692,18 +659,13 @@ function HundredAnimation({ onClose }) {
             }}
             style={{
               display: 'inline-block',
-              color:
-                index === 1
-                  ? '#27654f'
-                  : '#8f2030',
-              fontFamily:
-                'Georgia, "Times New Roman", serif',
-              fontSize:
-                'clamp(100px, 28vw, 210px)',
+              color: index === 1 ? '#27654f' : '#8f2030',
+              fontFamily: 'Georgia, "Times New Roman", serif',
+              fontSize: 'clamp(100px,28vw,210px)',
               fontWeight: 700,
               lineHeight: 1,
               textShadow:
-                '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0, 0, 0, 0.24)'
+                '4px 7px 0 #d9ad47, 8px 13px 18px rgba(0,0,0,.24)'
             }}
           >
             {number}
@@ -722,9 +684,9 @@ function GoldenArches() {
         position: 'absolute',
         left: '50%',
         top: '52%',
-        width: '360px',
-        height: '330px',
-        transform: 'translate(-50%, -50%)',
+        width: 360,
+        height: 330,
+        transform: 'translate(-50%,-50%)',
         opacity: 0.2,
         pointerEvents: 'none'
       }}
@@ -732,12 +694,12 @@ function GoldenArches() {
       <div
         style={{
           position: 'absolute',
-          left: '14px',
-          top: '6px',
-          width: '164px',
-          height: '300px',
+          left: 14,
+          top: 6,
+          width: 164,
+          height: 300,
           border: '36px solid #ffc72c',
-          borderBottom: '0',
+          borderBottom: 0,
           borderRadius: '95px 95px 0 0',
           transform: 'rotate(-4deg)'
         }}
@@ -746,12 +708,12 @@ function GoldenArches() {
       <div
         style={{
           position: 'absolute',
-          right: '14px',
-          top: '6px',
-          width: '164px',
-          height: '300px',
+          right: 14,
+          top: 6,
+          width: 164,
+          height: 300,
           border: '36px solid #ffc72c',
-          borderBottom: '0',
+          borderBottom: 0,
           borderRadius: '95px 95px 0 0',
           transform: 'rotate(4deg)'
         }}
@@ -761,9 +723,9 @@ function GoldenArches() {
         style={{
           position: 'absolute',
           left: '50%',
-          top: '118px',
-          width: '38px',
-          height: '188px',
+          top: 118,
+          width: 38,
+          height: 188,
           transform: 'translateX(-50%)',
           background: '#ffc72c'
         }}
@@ -778,14 +740,14 @@ function McDonaldsContent({ day }) {
       className="day-content"
       style={{
         position: 'relative',
-        minHeight: '440px',
+        minHeight: 440,
         overflow: 'hidden',
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        borderRadius: '20px',
+        borderRadius: 20,
         background:
-          'linear-gradient(145deg, rgba(151, 28, 37, 0.09), rgba(226, 188, 89, 0.15))'
+          'linear-gradient(145deg,rgba(151,28,37,.09),rgba(226,188,89,.15))'
       }}
     >
       <GoldenArches />
@@ -795,17 +757,14 @@ function McDonaldsContent({ day }) {
         style={{
           position: 'relative',
           zIndex: 2,
-          maxWidth: '430px',
+          maxWidth: 430,
           padding: '50px 26px',
           color: '#27372f',
-          textShadow:
-            '0 1px 2px rgba(255, 255, 255, 0.95)'
+          textShadow: '0 1px 2px rgba(255,255,255,.95)'
         }}
       >
         {day.paragraphs.map((paragraph, index) => (
-          <p key={index}>
-            {paragraph}
-          </p>
+          <p key={index}>{paragraph}</p>
         ))}
       </div>
     </div>
@@ -825,15 +784,11 @@ function StandardContent({ day }) {
         </figure>
       )}
 
-      {day.type === 'bowling' && (
-        <BowlingAnimation />
-      )}
+      {day.type === 'bowling' && <BowlingAnimation />}
 
       <div className="day-message">
         {day.paragraphs?.map((paragraph, index) => (
-          <p key={index}>
-            {paragraph}
-          </p>
+          <p key={index}>{paragraph}</p>
         ))}
 
         {day.link && (
@@ -844,15 +799,14 @@ function StandardContent({ day }) {
               rel="noopener noreferrer"
               style={{
                 display: 'inline-block',
-                marginTop: '5px',
+                marginTop: 5,
                 color: '#8c292e',
-                fontFamily:
-                  'Arial, Helvetica, sans-serif',
-                fontSize: '14px',
+                fontFamily: 'Arial, Helvetica, sans-serif',
+                fontSize: 14,
                 fontWeight: 700,
                 textDecoration: 'none',
                 borderBottom: '1px solid #b59658',
-                paddingBottom: '3px'
+                paddingBottom: 3
               }}
             >
               {day.link.text}
@@ -864,47 +818,23 @@ function StandardContent({ day }) {
   )
 }
 
-function OpenDoorContent({
-  dayNumber,
-  day,
-  onClose
-}) {
+function OpenDoorContent({ dayNumber, day, onClose }) {
   if (day.type === 'hundred') {
-    return (
-      <HundredAnimation onClose={onClose} />
-    )
+    return <HundredAnimation onClose={onClose} />
   }
 
   return (
     <motion.section
       key={`content-${dayNumber}`}
       className={`poem-card calendar-content-card ${day.type}-card`}
-      initial={{
-        opacity: 0,
-        y: 20,
-        scale: 0.98
-      }}
-      animate={{
-        opacity: 1,
-        y: 0,
-        scale: 1
-      }}
-      exit={{
-        opacity: 0,
-        y: 15,
-        scale: 0.98
-      }}
+      initial={{ opacity: 0, y: 20, scale: 0.98 }}
+      animate={{ opacity: 1, y: 0, scale: 1 }}
+      exit={{ opacity: 0, y: 15, scale: 0.98 }}
       transition={{ duration: 0.6 }}
     >
       <header className="poem-header">
-        <p className="door-label">
-          Door {dayNumber}
-        </p>
-
-        <h1>
-          {day.title}
-        </h1>
-
+        <p className="door-label">Door {dayNumber}</p>
+        <h1>{day.title}</h1>
         <div className="title-line" />
       </header>
 
@@ -935,18 +865,12 @@ function SecretCodeMessage() {
             Teele’s Christmas Calendar
           </p>
 
-          <h1>
-            Nothing to see here... 🎄
-          </h1>
-
+          <h1>Nothing to see here... 🎄</h1>
           <div className="title-line" />
         </header>
 
         <div className="day-message">
-          <p>
-            Nice try. 😄
-          </p>
-
+          <p>Nice try. 😄</p>
           <p>
             You’ll have to wait for your next Christmas surprise.
           </p>
@@ -959,20 +883,11 @@ function SecretCodeMessage() {
 export default function App() {
   const [open, setOpen] = useState(false)
 
-  const params =
-    new URLSearchParams(window.location.search)
+  const params = new URLSearchParams(window.location.search)
+  const giftCode = params.get('gift')?.trim().toUpperCase()
 
-  const giftCode =
-    params
-      .get('gift')
-      ?.trim()
-      .toUpperCase()
-
-  const currentDayNumber =
-    secretLinks[giftCode]
-
-  const currentDay =
-    calendarDays[currentDayNumber]
+  const currentDayNumber = secretLinks[giftCode]
+  const currentDay = calendarDays[currentDayNumber]
 
   if (!currentDay) {
     return <SecretCodeMessage />
@@ -987,11 +902,13 @@ export default function App() {
         <AnimatePresence mode="wait">
           {!open ? (
             <CalendarDoor
+              key={`door-${currentDayNumber}`}
               day={currentDayNumber}
               onOpen={() => setOpen(true)}
             />
           ) : (
             <OpenDoorContent
+              key={`content-${currentDayNumber}`}
               dayNumber={currentDayNumber}
               day={currentDay}
               onClose={() => setOpen(false)}
