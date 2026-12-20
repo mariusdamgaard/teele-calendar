@@ -40,9 +40,40 @@ const calendarDays = {
   18:{type:'bowling',title:'How about a game of bowling? 🎳',paragraphs:bowlingText},
   19:{type:'image',title:'Retro Danish gingerbread',image:`${base}images/day-19-retro-gingerbread.jpg`,imageAlt:'Danish gingerbread from childhood',paragraphs:['A little more Danish gingerbread. 🇩🇰🎄','This is what gingerbread looked like when I was a kid.','So apparently I’m now old enough for my childhood Christmas treats to be considered retro. 😂']},
   20:{type:'image',title:'Your Orienteering Homework 🧭',image:`${base}images/legende.jpg`,imageAlt:'Orienteering map symbols and explanations',paragraphs:["Here's some homework before our next orienteering adventure!",'I expect you to know all these symbols by heart next time. 😄',"But don't worry if you still manage to get completely lost.",'Actually, I secretly hope I’m with you when it happens.','Because the longer it takes us to find our way back, the more time I get to spend with you.',"And honestly, getting lost with you doesn't sound like such a bad idea. ❤️"]},
-  21:{type:'image',title:'The Käsmu Ice Cream Run 🍦',image:`${base}images/day-07-kasmu-collage.jpg`,imageAlt:'Käsmu Shop and Käsmu harbour',paragraphs:['One run/walk to Käsmu.','Ice cream at the finish line.',"Running is optional. Ice cream isn't. 😄"]}
+  21:{type:'image',title:'The Käsmu Ice Cream Run 🍦',image:`${base}images/day-07-kasmu-collage.jpg`,imageAlt:'Käsmu Shop and Käsmu harbour',paragraphs:['One run/walk to Käsmu.','Ice cream at the finish line.',"Running is optional. Ice cream isn't. 😄"]},
+  22:{type:'image',title:'A Slightly Selfish Gift ❤️',image:`${base}images/Vesta.jpg`,imageAlt:'The unusual-looking building housing Vesta Restaurant',paragraphs:[
+    'I have to admit, this gift is a little selfish. 😊',
+    'For a long time, I kept passing this strange-looking building. There were always cars parked outside and people going in, but I had absolutely no idea what was happening in there.',
+    'Eventually, I discovered that it was actually a restaurant!',
+    "And ever since then, I've wanted to try it. There was just one small problem. I didn't really have anyone to go there with.",
+    'Well, that problem is finally solved. ❤️',
+    "But every time we've made plans to meet, I've tried to book us a table there. Unfortunately, it's always been fully booked by then. Apparently, this restaurant requires a little more planning! 😂",
+    'So now I need your help.',
+    "Give me a date a little further into the future when you're free, and I'll finally book us a table at Vesta.",
+    'Who knew that going to dinner could take so much planning? 😂❤️'
+  ]},
+  23:{type:'message',title:"You're the Spa Expert! ❤️",paragraphs:[
+    'I think it would be really nice to spend some time relaxing together. ❤️',
+    'Maybe just an afternoon at a spa, or perhaps even a whole weekend away.',
+    "I'll leave that part up to you. 😊",
+    "And since you have quite a bit more experience with spas than I do, I think it's probably safest to let you choose the place as well. 😄",
+    "I'll take care of the rest.",
+    "After all, the important part isn't really which spa we choose, or how long we stay.",
+    "It's simply spending that time together with you. ❤️"
+  ]},
+  24:{type:'message',title:'My Favourite Surprise This Year ❤️',paragraphs:[
+    "And so we've reached the last door. 🎄",
+    "Over the past 23 days, I've tried to come up with little surprises, silly ideas and excuses for us to spend more time together.",
+    'Some of them were probably better than others. 😄',
+    "But looking back at this year, I think the nicest surprise wasn't something I planned at all.",
+    'It was meeting you. ❤️',
+    "I've really enjoyed the time we've spent together, our conversations, our little adventures, and getting to know you better.",
+    'And I hope there will be plenty more of all of that in the coming year.',
+    "Because if there's one thing I'd like more of next year, it's time with you. ❤️",
+    'Merry Christmas, Teele! 🎄'
+  ]}
 }
-const secretLinks = {RQS:1,MFD:2,ZKP:3,KRM:4,XHT:5,GLV:6,PNC:7,YBF:8,VXQ:9,CBR:10,TPL:11,FYS:12,DKC:13,EKO:14,CKS:15,MCD:16,NJF:17,BWL:18,BWS:19,ORT:20,KIS:21}
+const secretLinks = {RQS:1,MFD:2,ZKP:3,KRM:4,XHT:5,GLV:6,PNC:7,YBF:8,VXQ:9,CBR:10,TPL:11,FYS:12,DKC:13,EKO:14,CKS:15,MCD:16,NJF:17,BWL:18,BWS:19,ORT:20,KIS:21,VST:22,SPA:23,XMS:24}
 
 function ChristmasDecorations(){return <><div className="door-border"/><div className="christmas-garland" aria-hidden="true"><div className="garland-branch garland-left"/><div className="garland-branch garland-middle"/><div className="garland-branch garland-right"/><span className="ornament ornament-red-one"/><span className="ornament ornament-gold-one"/><span className="ornament ornament-red-two"/><span className="ornament ornament-gold-two"/></div><div className="door-hinges" aria-hidden="true"><span className="hinge hinge-one"/><span className="hinge hinge-two"/><span className="hinge hinge-three"/></div><div className="upper-door-panel"><div className="christmas-wreath" aria-hidden="true"><span className="wreath-berry berry-one"/><span className="wreath-berry berry-two"/><span className="wreath-berry berry-three"/><span className="wreath-berry berry-four"/><div className="wreath-bow"><span className="bow-left"/><span className="bow-centre"/><span className="bow-right"/><span className="bow-tail bow-tail-left"/><span className="bow-tail bow-tail-right"/></div></div><p className="calendar-name"><span>Teele’s</span><span>Christmas</span><span>Calendar</span></p></div><div className="door-knob" aria-hidden="true"><span className="knob-highlight"/></div><div className="holly holly-left" aria-hidden="true"><span className="holly-leaf leaf-one"/><span className="holly-leaf leaf-two"/><span className="holly-berry"/></div><div className="holly holly-right" aria-hidden="true"><span className="holly-leaf leaf-one"/><span className="holly-leaf leaf-two"/><span className="holly-berry"/></div></>}
 function CalendarDoor({day,onOpen}){return <motion.button className="calendar-door" initial={{opacity:0,scale:.96}} animate={{opacity:1,scale:1}} exit={{rotateY:-85,opacity:0,transformOrigin:'left center'}} transition={{duration:.65}} onClick={onOpen} aria-label={`Open door ${day}`}><ChristmasDecorations/><div className="lower-door-panel"><div className="december-heading"><span className="heading-line"/><span>December</span><span className="heading-line"/></div><div className="door-number">{day}</div><div className="door-stars" aria-hidden="true"><span className="star star-one">✦</span><span className="star star-two">✦</span><span className="star star-three">✦</span><span className="star star-four">✦</span></div><Gift className="gift-icon"/><p className="tap-text">Tap to open</p></div></motion.button>}
